@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PhaseProgressBar — Variants Preview</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,600,700,900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'gray': { '50': '#F8F8FA', '100': '#F0F0F4', '200': '#E0E0E6', '300': '#CCCCD4', '400': '#9898A4', '500': '#6E6E7C', '600': '#4E4E5A', '700': '#36363E', '800': '#222228', '900': '#141418' },
+            'accent': { '300': '#FFD27A', '400': '#FFC44D', '500': '#FFAE1A', '600': '#E69800', '700': '#B87A00' },
+            'background': '#F8F8FA', 'surface': '#FFFFFF', 'primary': '#141418',
+            'text-primary': '#141418', 'text-secondary': '#6E6E7C', 'text-tertiary': '#9898A4', 'text-inverse': '#FFFFFF',
+            'border': '#E0E0E6',
+          },
+          fontFamily: { heading: ['Satoshi', 'sans-serif'], body: ['Satoshi', 'sans-serif'], mono: ['Source Code Pro', 'monospace'] },
+          spacing: { '0':'0px','2':'2px','4':'4px','8':'8px','12':'12px','16':'16px','20':'20px','24':'24px','32':'32px','40':'40px','48':'48px','64':'64px','80':'80px','96':'96px' },
+          borderRadius: { 'none':'0px','xs':'4px','sm':'8px','md':'12px','lg':'16px','xl':'20px','full':'9999px' },
+        },
+      },
+    }
+  </script>
+  <style>
+    body { font-family: 'Satoshi', sans-serif; background: #E0E0E6; }
+    .preview-frame { background: #FFFFFF; overflow: hidden; }
+    .variant-label { font-family: 'Source Code Pro', monospace; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #6E6E7C; padding: 12px 20px; background: #F0F0F4; border-bottom: 1px solid #E0E0E6; }
+    .viewport-label { font-family: 'Source Code Pro', monospace; font-size: 10px; color: #9898A4; text-align: center; padding: 6px; }
+  </style>
+</head>
+<body class="p-32">
+  <div class="max-w-[1400px] mx-auto">
+    <h1 class="font-heading font-black text-3xl text-text-primary mb-4">PhaseProgressBar</h1>
+    <p class="text-sm text-text-secondary mb-32">Shows expedition phase journey on the expedition detail page. 3 variants — shown at desktop and mobile with phase 5 (Conclave) active.</p>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- VARIANT A: Dots + Labels Connected -->
+    <!-- ════════════════════════════════════════ -->
+    <div class="mb-48">
+      <div class="variant-label">Variant A — Dots + Labels Connected</div>
+      <p class="text-xs text-text-tertiary px-20 py-8 bg-surface border-b border-border">Small dots with phase names, connected by lines. Amber for completed, gray for upcoming. Current phase has bolder text. Compact, scannable. On mobile, collapses to a segmented bar with text label.</p>
+      <div class="flex gap-24 p-24 bg-gray-200 rounded-b-md">
+        <div class="flex-1">
+          <div class="viewport-label">Desktop — 1280px</div>
+          <div class="preview-frame rounded-sm border border-border p-32" style="max-width:1280px;">
+            <div class="py-24">
+              <div class="flex items-center gap-2">
+                <!-- Completed phases -->
+                <div class="flex items-center gap-8"><div class="w-[8px] h-[8px] rounded-full bg-accent-500"></div><span class="text-xs font-medium text-text-secondary whitespace-nowrap">Announcement</span></div>
+                <div class="flex-1 h-[2px] min-w-[12px] bg-accent-500"></div>
+                <div class="flex items-center gap-8"><div class="w-[8px] h-[8px] rounded-full bg-accent-500"></div><span class="text-xs font-medium text-text-secondary whitespace-nowrap">Team</span></div>
+                <div class="flex-1 h-[2px] min-w-[12px] bg-accent-500"></div>
+                <div class="flex items-center gap-8"><div class="w-[8px] h-[8px] rounded-full bg-accent-500"></div><span class="text-xs font-medium text-text-secondary whitespace-nowrap">Expedition</span></div>
+                <div class="flex-1 h-[2px] min-w-[12px] bg-accent-500"></div>
+                <div class="flex items-center gap-8"><div class="w-[8px] h-[8px] rounded-full bg-accent-500"></div><span class="text-xs font-medium text-text-secondary whitespace-nowrap">Returns</span></div>
+                <div class="flex-1 h-[2px] min-w-[12px] bg-accent-500"></div>
+                <!-- Current phase -->
+                <div class="flex items-center gap-8"><div class="w-[8px] h-[8px] rounded-full bg-accent-500"></div><span class="text-xs font-semibold text-text-primary whitespace-nowrap">Conclave</span></div>
+                <div class="flex-1 h-[2px] min-w-[12px] bg-gray-200"></div>
+                <!-- Upcoming -->
+                <div class="flex items-center gap-8"><div class="w-[8px] h-[8px] rounded-full bg-gray-300"></div><span class="text-xs font-medium text-text-tertiary whitespace-nowrap">Voyage</span></div>
+                <div class="flex-1 h-[2px] min-w-[12px] bg-gray-200"></div>
+                <div class="flex items-center gap-8"><div class="w-[8px] h-[8px] rounded-full bg-gray-300"></div><span class="text-xs font-medium text-text-tertiary whitespace-nowrap">Chronicle</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="shrink-0">
+          <div class="viewport-label">Mobile — 375px</div>
+          <div class="preview-frame rounded-sm border border-border p-24" style="width:375px;">
+            <div class="py-24">
+              <div class="flex items-center gap-4 mb-8">
+                <div class="h-[4px] flex-1 rounded-full bg-accent-500"></div>
+                <div class="h-[4px] flex-1 rounded-full bg-accent-500"></div>
+                <div class="h-[4px] flex-1 rounded-full bg-accent-500"></div>
+                <div class="h-[4px] flex-1 rounded-full bg-accent-500"></div>
+                <div class="h-[4px] flex-1 rounded-full bg-accent-500"></div>
+                <div class="h-[4px] flex-1 rounded-full bg-gray-200"></div>
+                <div class="h-[4px] flex-1 rounded-full bg-gray-200"></div>
+              </div>
+              <p class="text-xs text-text-secondary">Phase 5 of 7: <span class="font-semibold text-text-primary">Conclave</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- VARIANT B: Numbered Steps -->
+    <!-- ════════════════════════════════════════ -->
+    <div class="mb-48">
+      <div class="variant-label">Variant B — Numbered Step Circles</div>
+      <p class="text-xs text-text-tertiary px-20 py-8 bg-surface border-b border-border">Numbered circles (like a stepper) with connecting lines. More visual weight than dots. Completed steps filled dark, current step has accent ring, future steps are outlined. Echoes the HowItWorks timeline for visual consistency.</p>
+      <div class="flex gap-24 p-24 bg-gray-200 rounded-b-md">
+        <div class="flex-1">
+          <div class="viewport-label">Desktop — 1280px</div>
+          <div class="preview-frame rounded-sm border border-border p-32" style="max-width:1280px;">
+            <div class="py-24">
+              <div class="flex items-center">
+                <!-- Completed -->
+                <div class="flex flex-col items-center"><div class="w-[28px] h-[28px] rounded-full bg-gray-900 text-text-inverse flex items-center justify-center text-[10px] font-bold">1</div><span class="text-[10px] text-text-tertiary mt-4">Announce</span></div>
+                <div class="flex-1 h-[2px] bg-gray-900 mx-4"></div>
+                <div class="flex flex-col items-center"><div class="w-[28px] h-[28px] rounded-full bg-gray-900 text-text-inverse flex items-center justify-center text-[10px] font-bold">2</div><span class="text-[10px] text-text-tertiary mt-4">Team</span></div>
+                <div class="flex-1 h-[2px] bg-gray-900 mx-4"></div>
+                <div class="flex flex-col items-center"><div class="w-[28px] h-[28px] rounded-full bg-gray-900 text-text-inverse flex items-center justify-center text-[10px] font-bold">3</div><span class="text-[10px] text-text-tertiary mt-4">Expedition</span></div>
+                <div class="flex-1 h-[2px] bg-gray-900 mx-4"></div>
+                <div class="flex flex-col items-center"><div class="w-[28px] h-[28px] rounded-full bg-gray-900 text-text-inverse flex items-center justify-center text-[10px] font-bold">4</div><span class="text-[10px] text-text-tertiary mt-4">Returns</span></div>
+                <div class="flex-1 h-[2px] bg-gray-300 mx-4"></div>
+                <!-- Current -->
+                <div class="flex flex-col items-center"><div class="w-[32px] h-[32px] rounded-full bg-accent-500 text-gray-900 flex items-center justify-center text-[11px] font-bold ring-4 ring-accent-300/30">5</div><span class="text-[10px] text-text-primary font-semibold mt-4">Conclave</span></div>
+                <div class="flex-1 h-[2px] bg-gray-200 mx-4"></div>
+                <!-- Future -->
+                <div class="flex flex-col items-center"><div class="w-[28px] h-[28px] rounded-full border-2 border-gray-300 flex items-center justify-center text-[10px] font-bold text-text-tertiary">6</div><span class="text-[10px] text-text-tertiary mt-4">Voyage</span></div>
+                <div class="flex-1 h-[2px] bg-gray-200 mx-4"></div>
+                <div class="flex flex-col items-center"><div class="w-[28px] h-[28px] rounded-full border-2 border-gray-300 flex items-center justify-center text-[10px] font-bold text-text-tertiary">7</div><span class="text-[10px] text-text-tertiary mt-4">Chronicle</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="shrink-0">
+          <div class="viewport-label">Mobile — 375px</div>
+          <div class="preview-frame rounded-sm border border-border p-24" style="width:375px;">
+            <div class="py-24">
+              <div class="flex items-center gap-2 mb-12">
+                <div class="w-[20px] h-[20px] rounded-full bg-gray-900 text-text-inverse flex items-center justify-center text-[8px] font-bold">1</div>
+                <div class="flex-1 h-[2px] bg-gray-900"></div>
+                <div class="w-[20px] h-[20px] rounded-full bg-gray-900 text-text-inverse flex items-center justify-center text-[8px] font-bold">2</div>
+                <div class="flex-1 h-[2px] bg-gray-900"></div>
+                <div class="w-[20px] h-[20px] rounded-full bg-gray-900 text-text-inverse flex items-center justify-center text-[8px] font-bold">3</div>
+                <div class="flex-1 h-[2px] bg-gray-900"></div>
+                <div class="w-[20px] h-[20px] rounded-full bg-gray-900 text-text-inverse flex items-center justify-center text-[8px] font-bold">4</div>
+                <div class="flex-1 h-[2px] bg-gray-300"></div>
+                <div class="w-[24px] h-[24px] rounded-full bg-accent-500 text-gray-900 flex items-center justify-center text-[9px] font-bold ring-2 ring-accent-300/30">5</div>
+                <div class="flex-1 h-[2px] bg-gray-200"></div>
+                <div class="w-[20px] h-[20px] rounded-full border-2 border-gray-300 flex items-center justify-center text-[8px] font-bold text-text-tertiary">6</div>
+                <div class="flex-1 h-[2px] bg-gray-200"></div>
+                <div class="w-[20px] h-[20px] rounded-full border-2 border-gray-300 flex items-center justify-center text-[8px] font-bold text-text-tertiary">7</div>
+              </div>
+              <p class="text-xs text-text-secondary">Phase 5: <span class="font-semibold text-text-primary">Conclave</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- VARIANT C: Contained Dark Bar -->
+    <!-- ════════════════════════════════════════ -->
+    <div class="mb-48">
+      <div class="variant-label">Variant C — Contained Dark Bar</div>
+      <p class="text-xs text-text-tertiary px-20 py-8 bg-surface border-b border-border">Dark background container with all phases listed inline. Completed phases in white, current in accent, future phases dimmed. Creates a strong visual band that separates header from article content. Matches the StatusElement dark treatment.</p>
+      <div class="flex gap-24 p-24 bg-gray-200 rounded-b-md">
+        <div class="flex-1">
+          <div class="viewport-label">Desktop — 1280px</div>
+          <div class="preview-frame rounded-sm border border-border" style="max-width:1280px;">
+            <div class="p-32">
+              <div class="bg-gray-900 rounded-md px-32 py-20">
+                <div class="flex items-center justify-between">
+                  <div class="flex items-center gap-24">
+                    <span class="text-xs font-medium text-gray-300">Announcement</span>
+                    <span class="text-gray-700">→</span>
+                    <span class="text-xs font-medium text-gray-300">Team</span>
+                    <span class="text-gray-700">→</span>
+                    <span class="text-xs font-medium text-gray-300">Expedition</span>
+                    <span class="text-gray-700">→</span>
+                    <span class="text-xs font-medium text-gray-300">Returns</span>
+                    <span class="text-gray-700">→</span>
+                    <span class="text-xs font-bold text-accent-500">Conclave</span>
+                    <span class="text-gray-700">→</span>
+                    <span class="text-xs font-medium text-gray-600">Voyage</span>
+                    <span class="text-gray-700">→</span>
+                    <span class="text-xs font-medium text-gray-600">Chronicle</span>
+                  </div>
+                  <span class="text-xs text-gray-500 font-mono">5/7</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="shrink-0">
+          <div class="viewport-label">Mobile — 375px</div>
+          <div class="preview-frame rounded-sm border border-border" style="width:375px;">
+            <div class="p-24">
+              <div class="bg-gray-900 rounded-md px-20 py-16">
+                <div class="flex items-center gap-4 mb-8">
+                  <div class="h-[3px] flex-1 rounded-full bg-gray-300"></div>
+                  <div class="h-[3px] flex-1 rounded-full bg-gray-300"></div>
+                  <div class="h-[3px] flex-1 rounded-full bg-gray-300"></div>
+                  <div class="h-[3px] flex-1 rounded-full bg-gray-300"></div>
+                  <div class="h-[3px] flex-1 rounded-full bg-accent-500"></div>
+                  <div class="h-[3px] flex-1 rounded-full bg-gray-700"></div>
+                  <div class="h-[3px] flex-1 rounded-full bg-gray-700"></div>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-bold text-accent-500">Conclave</span>
+                  <span class="text-xs text-gray-500 font-mono">5/7</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- COMPARISON: All completed (Chronicle) -->
+    <!-- ════════════════════════════════════════ -->
+    <div class="mb-48">
+      <div class="variant-label">Edge case — All Phases Complete (Chronicle)</div>
+      <p class="text-xs text-text-tertiary px-20 py-8 bg-surface border-b border-border">How each variant looks when the expedition is fully complete. Important for archive viewing.</p>
+      <div class="flex gap-24 p-24 bg-gray-200 rounded-b-md">
+        <div class="flex-1 space-y-24">
+          <!-- A complete -->
+          <div>
+            <div class="text-[10px] font-mono text-text-tertiary uppercase mb-4">Variant A — Complete</div>
+            <div class="preview-frame rounded-sm border border-border p-24">
+              <div class="flex items-center gap-4 mb-8">
+                <div class="h-[4px] flex-1 rounded-full bg-accent-500"></div>
+                <div class="h-[4px] flex-1 rounded-full bg-accent-500"></div>
+                <div class="h-[4px] flex-1 rounded-full bg-accent-500"></div>
+                <div class="h-[4px] flex-1 rounded-full bg-accent-500"></div>
+                <div class="h-[4px] flex-1 rounded-full bg-accent-500"></div>
+                <div class="h-[4px] flex-1 rounded-full bg-accent-500"></div>
+                <div class="h-[4px] flex-1 rounded-full bg-accent-500"></div>
+              </div>
+              <p class="text-xs text-text-secondary">Phase 7 of 7: <span class="font-semibold text-text-primary">Chronicle Published</span></p>
+            </div>
+          </div>
+          <!-- B complete -->
+          <div>
+            <div class="text-[10px] font-mono text-text-tertiary uppercase mb-4">Variant B — Complete</div>
+            <div class="preview-frame rounded-sm border border-border p-24">
+              <div class="flex items-center gap-2">
+                <div class="w-[20px] h-[20px] rounded-full bg-gray-900 text-text-inverse flex items-center justify-center text-[8px] font-bold">1</div>
+                <div class="flex-1 h-[2px] bg-gray-900"></div>
+                <div class="w-[20px] h-[20px] rounded-full bg-gray-900 text-text-inverse flex items-center justify-center text-[8px] font-bold">2</div>
+                <div class="flex-1 h-[2px] bg-gray-900"></div>
+                <div class="w-[20px] h-[20px] rounded-full bg-gray-900 text-text-inverse flex items-center justify-center text-[8px] font-bold">3</div>
+                <div class="flex-1 h-[2px] bg-gray-900"></div>
+                <div class="w-[20px] h-[20px] rounded-full bg-gray-900 text-text-inverse flex items-center justify-center text-[8px] font-bold">4</div>
+                <div class="flex-1 h-[2px] bg-gray-900"></div>
+                <div class="w-[20px] h-[20px] rounded-full bg-gray-900 text-text-inverse flex items-center justify-center text-[8px] font-bold">5</div>
+                <div class="flex-1 h-[2px] bg-gray-900"></div>
+                <div class="w-[20px] h-[20px] rounded-full bg-gray-900 text-text-inverse flex items-center justify-center text-[8px] font-bold">6</div>
+                <div class="flex-1 h-[2px] bg-gray-900"></div>
+                <div class="w-[24px] h-[24px] rounded-full bg-accent-500 text-gray-900 flex items-center justify-center text-[9px] font-bold ring-2 ring-accent-300/30">7</div>
+              </div>
+              <p class="text-xs text-text-secondary mt-8">Phase 7: <span class="font-semibold text-text-primary">Chronicle Published</span></p>
+            </div>
+          </div>
+          <!-- C complete -->
+          <div>
+            <div class="text-[10px] font-mono text-text-tertiary uppercase mb-4">Variant C — Complete</div>
+            <div class="preview-frame rounded-sm border border-border p-24">
+              <div class="bg-gray-900 rounded-md px-20 py-16">
+                <div class="flex items-center gap-4 mb-8">
+                  <div class="h-[3px] flex-1 rounded-full bg-accent-500"></div>
+                  <div class="h-[3px] flex-1 rounded-full bg-accent-500"></div>
+                  <div class="h-[3px] flex-1 rounded-full bg-accent-500"></div>
+                  <div class="h-[3px] flex-1 rounded-full bg-accent-500"></div>
+                  <div class="h-[3px] flex-1 rounded-full bg-accent-500"></div>
+                  <div class="h-[3px] flex-1 rounded-full bg-accent-500"></div>
+                  <div class="h-[3px] flex-1 rounded-full bg-accent-500"></div>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-bold text-accent-500">Chronicle Published</span>
+                  <span class="text-xs text-gray-500 font-mono">7/7</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>

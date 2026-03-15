@@ -1,0 +1,169 @@
+{
+  "screen_name": "landing_page",
+  "viewport": "desktop",
+  "image_width": 1280,
+  "image_height": 2800,
+  "variant_note": "Structure locked. Visual variant (A linear / B condensed / C narrative) deferred to Stage 3.",
+  "elements": [
+    {
+      "type": "nav",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 64,
+      "label": "Top nav: logo left, links center (Expeditions, Archive), Join Discord button right",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "container",
+      "x": 0,
+      "y": 64,
+      "w": 1280,
+      "h": 200,
+      "label": "Status element: expedition phase + countdown + topic. Full visual weight on load, collapses to slim sub-header on scroll.",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "container",
+      "x": 0,
+      "y": 264,
+      "w": 1280,
+      "h": 536,
+      "label": "Section 1: Opening pitch \u2014 headline, supporting text, Join Discord CTA",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "text_heading",
+      "x": 200,
+      "y": 340,
+      "w": 880,
+      "h": 80,
+      "label": "Primary headline: one-line value proposition",
+      "depth": 1,
+      "parent": 2
+    },
+    {
+      "type": "text_body",
+      "x": 300,
+      "y": 440,
+      "w": 680,
+      "h": 60,
+      "label": "Supporting text: 2-3 sentences expanding the pitch",
+      "depth": 1,
+      "parent": 2
+    },
+    {
+      "type": "button",
+      "x": 540,
+      "y": 530,
+      "w": 200,
+      "h": 48,
+      "label": "Join Discord CTA (primary)",
+      "depth": 1,
+      "parent": 2
+    },
+    {
+      "type": "container",
+      "x": 0,
+      "y": 800,
+      "w": 1280,
+      "h": 700,
+      "label": "Section 2: How It Works \u2014 expedition lifecycle visual (timeline/stepper with phase icons and short descriptions)",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "text_heading",
+      "x": 200,
+      "y": 840,
+      "w": 880,
+      "h": 48,
+      "label": "Section heading: How Expeditions Work",
+      "depth": 1,
+      "parent": 6
+    },
+    {
+      "type": "container",
+      "x": 120,
+      "y": 920,
+      "w": 1040,
+      "h": 500,
+      "label": "Lifecycle visual: horizontal timeline or step-by-step showing phases with icons and short descriptions",
+      "depth": 1,
+      "parent": 6
+    },
+    {
+      "type": "container",
+      "x": 0,
+      "y": 1500,
+      "w": 1280,
+      "h": 700,
+      "label": "Section 3: Expedition Showcase \u2014 at launch, single featured expedition (narrative) or small card grid. Treatment deferred to Stage 3.",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "text_heading",
+      "x": 200,
+      "y": 1540,
+      "w": 880,
+      "h": 48,
+      "label": "Section heading: What We have Built",
+      "depth": 1,
+      "parent": 9
+    },
+    {
+      "type": "container",
+      "x": 120,
+      "y": 1620,
+      "w": 1040,
+      "h": 500,
+      "label": "Expedition showcase content: featured expedition or card grid, links to full write-ups",
+      "depth": 1,
+      "parent": 9
+    },
+    {
+      "type": "container",
+      "x": 0,
+      "y": 2200,
+      "w": 1280,
+      "h": 500,
+      "label": "Section 4: Closing CTA \u2014 contextual headline tied to current expedition state, supporting text, Join Discord button",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "text_heading",
+      "x": 200,
+      "y": 2300,
+      "w": 880,
+      "h": 60,
+      "label": "Closing headline: contextual pitch (e.g., Expedition 3 is underway. The next one could be yours.)",
+      "depth": 1,
+      "parent": 12
+    },
+    {
+      "type": "text_body",
+      "x": 300,
+      "y": 2380,
+      "w": 680,
+      "h": 48,
+      "label": "Brief supporting text reinforcing the ask",
+      "depth": 1,
+      "parent": 12
+    },
+    {
+      "type": "button",
+      "x": 540,
+      "y": 2460,
+      "w": 200,
+      "h": 48,
+      "label": "Join Discord CTA (primary, repeated)",
+      "depth": 1,
+      "parent": 12
+    }
+  ]
+}

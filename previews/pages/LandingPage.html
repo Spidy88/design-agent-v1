@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Landing Page — Full Assembly Preview</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,600,700,900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'gray': { '50': '#F8F8FA', '100': '#F0F0F4', '200': '#E0E0E6', '300': '#CCCCD4', '400': '#9898A4', '500': '#6E6E7C', '600': '#4E4E5A', '700': '#36363E', '800': '#222228', '900': '#141418' },
+            'accent': { '300': '#FFD27A', '400': '#FFC44D', '500': '#FFAE1A', '600': '#E69800', '700': '#B87A00' },
+            'background': '#F8F8FA', 'surface': '#FFFFFF', 'primary': '#141418', 'primary-hover': '#222228',
+            'text-primary': '#141418', 'text-secondary': '#6E6E7C', 'text-tertiary': '#9898A4', 'text-inverse': '#FFFFFF',
+            'border': '#E0E0E6', 'border-strong': '#CCCCD4',
+          },
+          fontFamily: { heading: ['Satoshi', 'sans-serif'], body: ['Satoshi', 'sans-serif'], mono: ['Source Code Pro', 'monospace'] },
+          spacing: { '0':'0px','2':'2px','4':'4px','8':'8px','12':'12px','16':'16px','20':'20px','24':'24px','32':'32px','40':'40px','48':'48px','64':'64px','80':'80px','96':'96px','128':'128px' },
+          borderRadius: { 'none':'0px','xs':'4px','sm':'8px','md':'12px','lg':'16px','xl':'20px','full':'9999px' },
+          boxShadow: { 'xs':'0 1px 2px rgba(20,20,24,0.04)','sm':'0 2px 8px rgba(20,20,24,0.06)','md':'0 4px 16px rgba(20,20,24,0.08)','lg':'0 12px 40px rgba(20,20,24,0.1)' },
+        },
+      },
+    }
+  </script>
+  <style>
+    body { font-family: 'Satoshi', sans-serif; background: #E0E0E6; margin: 0; }
+    .preview-frame { background: #F8F8FA; overflow: hidden; box-shadow: 0 4px 16px rgba(20,20,24,0.08); }
+    .page-label { font-family: 'Source Code Pro', monospace; font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: #141418; font-weight: 600; }
+    .viewport-label { font-family: 'Source Code Pro', monospace; font-size: 10px; color: #9898A4; text-align: center; padding: 8px; }
+    .placeholder-img { background: linear-gradient(135deg, #222228 0%, #36363E 50%, #222228 100%); display: flex; align-items: center; justify-content: center; color: #6E6E7C; font-size: 11px; font-family: 'Source Code Pro', monospace; }
+    .illustration-zone { background: linear-gradient(135deg, #E0E0E6 0%, #CCCCD4 50%, #E0E0E6 100%); display: flex; align-items: center; justify-content: center; color: #9898A4; font-size: 10px; font-family: 'Source Code Pro', monospace; }
+  </style>
+</head>
+<body class="p-32">
+  <div class="max-w-[1500px] mx-auto">
+    <div class="mb-24">
+      <span class="page-label">Stage 5 — Landing Page Assembly</span>
+      <p class="text-sm text-text-secondary mt-4">Route: / &nbsp;|&nbsp; Strategy: reflow &nbsp;|&nbsp; Components: NavBar, StatusElement, HeroSection, HowItWorks, ExpeditionCardFeatured, JoinCTA</p>
+    </div>
+
+    <div class="flex gap-32 items-start">
+
+      <!-- ═══════════════════════════════════════ -->
+      <!-- DESKTOP — 1280px -->
+      <!-- ═══════════════════════════════════════ -->
+      <div class="flex-1">
+        <div class="viewport-label">Desktop — 1280px</div>
+        <div class="preview-frame rounded-md border border-border" style="max-width:1280px;">
+
+          <!-- NavBar -->
+          <nav class="w-full bg-surface border-b border-border">
+            <div class="max-w-[1280px] mx-auto px-48 flex items-center justify-between h-[64px]">
+              <a href="#" class="font-heading font-black text-xl text-text-primary tracking-tight">Unreal Expeditions</a>
+              <div class="flex items-center gap-32">
+                <a href="#" class="text-sm font-medium text-text-secondary hover:text-text-primary transition-colors">Expeditions</a>
+                <button class="bg-primary text-text-inverse text-sm font-semibold px-20 py-8 rounded-sm hover:bg-primary-hover transition-colors">Join Discord</button>
+              </div>
+            </div>
+          </nav>
+
+          <!-- StatusElement — Expanded -->
+          <div class="w-full bg-gray-900 text-text-inverse py-40">
+            <div class="max-w-[1280px] mx-auto px-48">
+              <p class="text-xs font-semibold uppercase tracking-wider text-accent-500 mb-12">Current Expedition</p>
+              <a href="#" class="block group">
+                <h2 class="font-heading font-black text-[31px] tracking-tight mb-16 group-hover:text-accent-500 transition-colors">Unreal Engine Replication Graph</h2>
+              </a>
+              <div class="flex items-center gap-4 mb-12">
+                <div class="h-[4px] flex-1 rounded-full bg-accent-500"></div>
+                <div class="h-[4px] flex-1 rounded-full bg-accent-500"></div>
+                <div class="h-[4px] flex-1 rounded-full bg-accent-500"></div>
+                <div class="h-[4px] flex-1 rounded-full bg-gray-700"></div>
+                <div class="h-[4px] flex-1 rounded-full bg-gray-700"></div>
+                <div class="h-[4px] flex-1 rounded-full bg-gray-700"></div>
+                <div class="h-[4px] flex-1 rounded-full bg-gray-700"></div>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-sm font-medium text-gray-300">Phase: <span class="text-text-inverse">Expedition</span></span>
+                <span class="text-sm text-gray-400">4 days remaining</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section 1: Hero / Pitch -->
+          <section class="w-full bg-background py-96">
+            <div class="max-w-[800px] mx-auto px-48 text-center">
+              <h1 class="font-heading font-black text-[49px] leading-tight tracking-tighter text-text-primary mb-20">Go deeper than the docs.</h1>
+              <p class="text-xl text-text-secondary leading-relaxed mb-40 max-w-[600px] mx-auto">Collaborative research expeditions into Unreal Engine internals. Small squads. Real code. Lasting resources.</p>
+              <button class="inline-flex items-center gap-8 bg-primary text-text-inverse font-semibold text-base px-32 py-12 rounded-sm hover:bg-primary-hover transition-colors">
+                Join Discord
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6.5 3.5L11 8l-4.5 4.5" stroke="currentColor" stroke-width="2" /></svg>
+              </button>
+            </div>
+          </section>
+
+          <!-- Section 2: How It Works (Variant X — alternating blocks) -->
+          <section class="w-full bg-surface py-96">
+            <div class="max-w-[1280px] mx-auto px-48">
+              <div class="text-center mb-80">
+                <h2 class="font-heading font-black text-[39px] tracking-tight text-text-primary mb-12">How an expedition works</h2>
+                <p class="text-base text-text-secondary max-w-[480px] mx-auto">Seven phases. One team. A resource that lasts.</p>
+              </div>
+
+              <!-- Phase 1: text left, graphic right -->
+              <div class="flex items-center gap-64 mb-80">
+                <div class="flex-1">
+                  <div class="flex items-baseline gap-16 mb-16">
+                    <span class="font-heading font-black text-[64px] leading-none text-gray-200">01</span>
+                    <h3 class="font-heading font-black text-2xl text-text-primary tracking-tight">Announcement</h3>
+                  </div>
+                  <p class="text-base text-text-secondary leading-relaxed max-w-[440px]">A topic drops in the community. It's specific, scoped, and immediately interesting — something every UE developer has wondered about but never had time to properly investigate.</p>
+                </div>
+                <div class="w-[400px] h-[260px] shrink-0 rounded-md illustration-zone"><span>Illustration zone</span></div>
+              </div>
+
+              <!-- Phase 2: graphic left, text right -->
+              <div class="flex items-center gap-64 mb-80 flex-row-reverse">
+                <div class="flex-1">
+                  <div class="flex items-baseline gap-16 mb-16">
+                    <span class="font-heading font-black text-[64px] leading-none text-gray-200">02</span>
+                    <h3 class="font-heading font-black text-2xl text-text-primary tracking-tight">Team</h3>
+                  </div>
+                  <p class="text-base text-text-secondary leading-relaxed max-w-[440px]">Developers opt in and self-organize into a small squad. Each member brings different experience levels. The diversity is the point.</p>
+                </div>
+                <div class="w-[400px] h-[260px] shrink-0 rounded-md illustration-zone"><span>Illustration zone</span></div>
+              </div>
+
+              <!-- Phase 3 -->
+              <div class="flex items-center gap-64 mb-80">
+                <div class="flex-1">
+                  <div class="flex items-baseline gap-16 mb-16">
+                    <span class="font-heading font-black text-[64px] leading-none text-gray-200">03</span>
+                    <h3 class="font-heading font-black text-2xl text-text-primary tracking-tight">Expedition</h3>
+                  </div>
+                  <p class="text-base text-text-secondary leading-relaxed max-w-[440px]">The squad goes deep. Source code gets cracked open, test projects get spun up, assumptions get challenged. Hands-on collaborative research.</p>
+                </div>
+                <div class="w-[400px] h-[260px] shrink-0 rounded-md illustration-zone"><span>Illustration zone</span></div>
+              </div>
+
+              <!-- Phase 4 -->
+              <div class="flex items-center gap-64 mb-80 flex-row-reverse">
+                <div class="flex-1">
+                  <div class="flex items-baseline gap-16 mb-16">
+                    <span class="font-heading font-black text-[64px] leading-none text-gray-200">04</span>
+                    <h3 class="font-heading font-black text-2xl text-text-primary tracking-tight">Returns</h3>
+                  </div>
+                  <p class="text-base text-text-secondary leading-relaxed max-w-[440px]">Each member shares what they found — raw findings, code snippets, diagrams, insights. The unfiltered truth of what they discovered in the engine.</p>
+                </div>
+                <div class="w-[400px] h-[260px] shrink-0 rounded-md illustration-zone"><span>Illustration zone</span></div>
+              </div>
+
+              <!-- Phase 5 -->
+              <div class="flex items-center gap-64 mb-80">
+                <div class="flex-1">
+                  <div class="flex items-baseline gap-16 mb-16">
+                    <span class="font-heading font-black text-[64px] leading-none text-gray-200">05</span>
+                    <h3 class="font-heading font-black text-2xl text-text-primary tracking-tight">Conclave</h3>
+                  </div>
+                  <p class="text-base text-text-secondary leading-relaxed max-w-[440px]">The squad meets to synthesize findings. Individual discoveries become shared understanding. Disagreements surface and get resolved with evidence.</p>
+                </div>
+                <div class="w-[400px] h-[260px] shrink-0 rounded-md illustration-zone"><span>Illustration zone</span></div>
+              </div>
+
+              <!-- Phase 6 -->
+              <div class="flex items-center gap-64 mb-80 flex-row-reverse">
+                <div class="flex-1">
+                  <div class="flex items-baseline gap-16 mb-16">
+                    <span class="font-heading font-black text-[64px] leading-none text-gray-200">06</span>
+                    <h3 class="font-heading font-black text-2xl text-text-primary tracking-tight">Voyage</h3>
+                  </div>
+                  <p class="text-base text-text-secondary leading-relaxed max-w-[440px]">Raw findings get distilled into a polished, permanent learning resource. Code examples get cleaned up, diagrams get refined, the narrative gets shaped.</p>
+                </div>
+                <div class="w-[400px] h-[260px] shrink-0 rounded-md illustration-zone"><span>Illustration zone</span></div>
+              </div>
+
+              <!-- Phase 7 -->
+              <div class="flex items-center gap-64">
+                <div class="flex-1">
+                  <div class="flex items-baseline gap-16 mb-16">
+                    <span class="font-heading font-black text-[64px] leading-none text-gray-200">07</span>
+                    <h3 class="font-heading font-black text-2xl text-text-primary tracking-tight">Chronicle</h3>
+                  </div>
+                  <p class="text-base text-text-secondary leading-relaxed max-w-[440px]">Published to the archive. A lasting contribution to the Unreal Engine community — the kind of resource that didn't exist before and now always will.</p>
+                </div>
+                <div class="w-[400px] h-[260px] shrink-0 rounded-md illustration-zone"><span>Illustration zone</span></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Section 3: Expedition Showcase (Featured Card) -->
+          <section class="w-full bg-background py-96">
+            <div class="max-w-[1280px] mx-auto px-48">
+              <div class="text-center mb-48">
+                <h2 class="font-heading font-black text-[39px] tracking-tight text-text-primary mb-12">Latest expedition</h2>
+                <p class="text-base text-text-secondary">See what we've been researching.</p>
+              </div>
+
+              <!-- ExpeditionCardFeatured -->
+              <a href="#" class="group block relative rounded-md overflow-hidden" style="height: 400px;">
+                <div class="absolute inset-0 placeholder-img"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-gray-900/60 to-transparent"></div>
+                <div class="absolute bottom-0 left-0 right-0 p-40">
+                  <div class="flex items-center gap-8 mb-12">
+                    <span class="text-xs font-semibold uppercase tracking-wide text-accent-500">Networking</span>
+                    <span class="text-xs text-gray-400">&middot;</span>
+                    <span class="text-xs text-gray-400">Chronicle Published</span>
+                  </div>
+                  <h3 class="font-heading font-black text-3xl text-text-inverse leading-snug mb-12 group-hover:text-accent-300 transition-colors">Understanding the Replication Graph</h3>
+                  <p class="text-base text-gray-300 leading-normal max-w-[600px] mb-20">A deep dive into how Unreal Engine's Replication Graph optimizes network relevancy for large-scale multiplayer games.</p>
+                  <div class="flex items-center gap-16">
+                    <div class="flex items-center">
+                      <div class="w-[32px] h-[32px] rounded-full bg-gray-700 flex items-center justify-center text-xs font-medium text-gray-300 border-2 border-gray-800">NF</div>
+                      <div class="w-[32px] h-[32px] rounded-full bg-gray-700 flex items-center justify-center text-xs font-medium text-gray-300 -ml-[6px] border-2 border-gray-800">AK</div>
+                      <div class="w-[32px] h-[32px] rounded-full bg-gray-700 flex items-center justify-center text-xs font-medium text-gray-300 -ml-[6px] border-2 border-gray-800">JR</div>
+                    </div>
+                    <span class="text-sm text-gray-400">Feb 2026 &middot; 18 min read</span>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </section>
+
+          <!-- Section 4: Join CTA -->
+          <section class="w-full bg-gray-900 text-text-inverse py-96">
+            <div class="max-w-[640px] mx-auto px-48 text-center">
+              <h2 class="font-heading font-black text-[39px] tracking-tight mb-16">Ready to go deep?</h2>
+              <p class="text-lg text-gray-300 leading-relaxed mb-32">Join a community of developers who take the time to truly understand how Unreal Engine works.</p>
+              <button class="inline-flex items-center gap-8 bg-accent-500 text-gray-900 font-semibold text-base px-32 py-12 rounded-sm hover:bg-accent-300 transition-colors">
+                Join Discord
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6.5 3.5L11 8l-4.5 4.5" stroke="currentColor" stroke-width="2" /></svg>
+              </button>
+            </div>
+          </section>
+
+        </div>
+      </div>
+
+      <!-- ═══════════════════════════════════════ -->
+      <!-- MOBILE — 375px -->
+      <!-- ═══════════════════════════════════════ -->
+      <div class="shrink-0">
+        <div class="viewport-label">Mobile — 375px</div>
+        <div class="preview-frame rounded-md border border-border" style="width:375px;">
+
+          <!-- NavBar (top only — bottom tab bar would be fixed) -->
+          <nav class="w-full bg-surface border-b border-border">
+            <div class="px-24 flex items-center justify-between h-[64px]">
+              <a href="#" class="font-heading font-black text-xl text-text-primary tracking-tight">Unreal Expeditions</a>
+              <button class="bg-primary text-text-inverse text-xs font-semibold px-16 py-8 rounded-sm">Join Discord</button>
+            </div>
+          </nav>
+
+          <!-- StatusElement — Expanded -->
+          <div class="w-full bg-gray-900 text-text-inverse py-32">
+            <div class="px-24">
+              <p class="text-xs font-semibold uppercase tracking-wider text-accent-500 mb-12">Current Expedition</p>
+              <h2 class="font-heading font-black text-[25px] tracking-tight mb-16">Unreal Engine Replication Graph</h2>
+              <div class="flex items-center gap-4 mb-12">
+                <div class="h-[4px] flex-1 rounded-full bg-accent-500"></div>
+                <div class="h-[4px] flex-1 rounded-full bg-accent-500"></div>
+                <div class="h-[4px] flex-1 rounded-full bg-accent-500"></div>
+                <div class="h-[4px] flex-1 rounded-full bg-gray-700"></div>
+                <div class="h-[4px] flex-1 rounded-full bg-gray-700"></div>
+                <div class="h-[4px] flex-1 rounded-full bg-gray-700"></div>
+                <div class="h-[4px] flex-1 rounded-full bg-gray-700"></div>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-sm font-medium text-gray-300">Phase: <span class="text-text-inverse">Expedition</span></span>
+                <span class="text-sm text-gray-400">4 days</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section 1: Hero -->
+          <section class="w-full bg-background py-64">
+            <div class="px-24 text-center">
+              <h1 class="font-heading font-black text-[31px] leading-tight tracking-tighter text-text-primary mb-20">Go deeper than the docs.</h1>
+              <p class="text-lg text-text-secondary leading-relaxed mb-40">Collaborative research expeditions into Unreal Engine internals. Small squads. Real code. Lasting resources.</p>
+              <button class="inline-flex items-center gap-8 bg-primary text-text-inverse font-semibold text-base px-32 py-12 rounded-sm w-full justify-center">
+                Join Discord
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6.5 3.5L11 8l-4.5 4.5" stroke="currentColor" stroke-width="2" /></svg>
+              </button>
+            </div>
+          </section>
+
+          <!-- Section 2: How It Works (mobile stacked) -->
+          <section class="w-full bg-surface py-64">
+            <div class="px-24">
+              <div class="text-center mb-48">
+                <h2 class="font-heading font-black text-[25px] tracking-tight text-text-primary mb-8">How an expedition works</h2>
+                <p class="text-sm text-text-secondary">Seven phases. One team. A resource that lasts.</p>
+              </div>
+
+              <div class="space-y-48">
+                <!-- Phase 1 -->
+                <div>
+                  <div class="w-full aspect-[16/10] rounded-md illustration-zone mb-20"><span>Illustration</span></div>
+                  <div class="flex items-baseline gap-12 mb-8">
+                    <span class="font-heading font-black text-[39px] leading-none text-gray-200">01</span>
+                    <h3 class="font-heading font-black text-xl text-text-primary tracking-tight">Announcement</h3>
+                  </div>
+                  <p class="text-sm text-text-secondary leading-relaxed">A topic drops in the community. Specific, scoped, and immediately interesting.</p>
+                </div>
+                <!-- Phase 2 -->
+                <div>
+                  <div class="w-full aspect-[16/10] rounded-md illustration-zone mb-20"><span>Illustration</span></div>
+                  <div class="flex items-baseline gap-12 mb-8">
+                    <span class="font-heading font-black text-[39px] leading-none text-gray-200">02</span>
+                    <h3 class="font-heading font-black text-xl text-text-primary tracking-tight">Team</h3>
+                  </div>
+                  <p class="text-sm text-text-secondary leading-relaxed">Developers self-organize into a small squad. Diversity is the point.</p>
+                </div>
+                <!-- Phase 3 -->
+                <div>
+                  <div class="w-full aspect-[16/10] rounded-md illustration-zone mb-20"><span>Illustration</span></div>
+                  <div class="flex items-baseline gap-12 mb-8">
+                    <span class="font-heading font-black text-[39px] leading-none text-gray-200">03</span>
+                    <h3 class="font-heading font-black text-xl text-text-primary tracking-tight">Expedition</h3>
+                  </div>
+                  <p class="text-sm text-text-secondary leading-relaxed">Source code cracked open. Assumptions challenged. Hands-on research.</p>
+                </div>
+                <!-- Phase 4 -->
+                <div>
+                  <div class="w-full aspect-[16/10] rounded-md illustration-zone mb-20"><span>Illustration</span></div>
+                  <div class="flex items-baseline gap-12 mb-8">
+                    <span class="font-heading font-black text-[39px] leading-none text-gray-200">04</span>
+                    <h3 class="font-heading font-black text-xl text-text-primary tracking-tight">Returns</h3>
+                  </div>
+                  <p class="text-sm text-text-secondary leading-relaxed">Raw findings shared — code, diagrams, insights.</p>
+                </div>
+                <!-- Phase 5 -->
+                <div>
+                  <div class="w-full aspect-[16/10] rounded-md illustration-zone mb-20"><span>Illustration</span></div>
+                  <div class="flex items-baseline gap-12 mb-8">
+                    <span class="font-heading font-black text-[39px] leading-none text-gray-200">05</span>
+                    <h3 class="font-heading font-black text-xl text-text-primary tracking-tight">Conclave</h3>
+                  </div>
+                  <p class="text-sm text-text-secondary leading-relaxed">Squad synthesizes. Disagreements resolved with evidence.</p>
+                </div>
+                <!-- Phase 6 -->
+                <div>
+                  <div class="w-full aspect-[16/10] rounded-md illustration-zone mb-20"><span>Illustration</span></div>
+                  <div class="flex items-baseline gap-12 mb-8">
+                    <span class="font-heading font-black text-[39px] leading-none text-gray-200">06</span>
+                    <h3 class="font-heading font-black text-xl text-text-primary tracking-tight">Voyage</h3>
+                  </div>
+                  <p class="text-sm text-text-secondary leading-relaxed">Polished into a permanent learning resource.</p>
+                </div>
+                <!-- Phase 7 -->
+                <div>
+                  <div class="w-full aspect-[16/10] rounded-md illustration-zone mb-20"><span>Illustration</span></div>
+                  <div class="flex items-baseline gap-12 mb-8">
+                    <span class="font-heading font-black text-[39px] leading-none text-gray-200">07</span>
+                    <h3 class="font-heading font-black text-xl text-text-primary tracking-tight">Chronicle</h3>
+                  </div>
+                  <p class="text-sm text-text-secondary leading-relaxed">Published to the archive. A lasting contribution.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Section 3: Expedition Showcase -->
+          <section class="w-full bg-background py-64">
+            <div class="px-24">
+              <div class="text-center mb-32">
+                <h2 class="font-heading font-black text-[25px] tracking-tight text-text-primary mb-8">Latest expedition</h2>
+                <p class="text-sm text-text-secondary">See what we've been researching.</p>
+              </div>
+
+              <a href="#" class="group block relative rounded-md overflow-hidden" style="height: 380px;">
+                <div class="absolute inset-0 placeholder-img"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-gray-900/70 to-transparent"></div>
+                <div class="absolute bottom-0 left-0 right-0 p-24">
+                  <div class="flex items-center gap-8 mb-8">
+                    <span class="text-xs font-semibold uppercase tracking-wide text-accent-500">Networking</span>
+                    <span class="text-xs text-gray-400">&middot;</span>
+                    <span class="text-xs text-gray-400">Chronicle</span>
+                  </div>
+                  <h3 class="font-heading font-black text-2xl text-text-inverse leading-snug mb-12">Understanding the Replication Graph</h3>
+                  <p class="text-sm text-gray-300 leading-normal mb-16">A deep dive into Replication Graph network relevancy optimization.</p>
+                  <div class="flex items-center gap-12">
+                    <div class="flex items-center">
+                      <div class="w-[28px] h-[28px] rounded-full bg-gray-700 flex items-center justify-center text-xs font-medium text-gray-300 border-2 border-gray-800">NF</div>
+                      <div class="w-[28px] h-[28px] rounded-full bg-gray-700 flex items-center justify-center text-xs font-medium text-gray-300 -ml-[4px] border-2 border-gray-800">AK</div>
+                    </div>
+                    <span class="text-xs text-gray-400">18 min read</span>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </section>
+
+          <!-- Section 4: Join CTA -->
+          <section class="w-full bg-gray-900 text-text-inverse py-64">
+            <div class="px-24 text-center">
+              <h2 class="font-heading font-black text-[31px] tracking-tight mb-16">Ready to go deep?</h2>
+              <p class="text-base text-gray-300 leading-relaxed mb-32">Join a community of developers who take the time to truly understand how Unreal Engine works.</p>
+              <button class="inline-flex items-center gap-8 bg-accent-500 text-gray-900 font-semibold text-base px-32 py-12 rounded-sm w-full justify-center">
+                Join Discord
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6.5 3.5L11 8l-4.5 4.5" stroke="currentColor" stroke-width="2" /></svg>
+              </button>
+            </div>
+          </section>
+
+          <!-- Bottom tab bar indicator -->
+          <nav class="w-full bg-surface border-t border-border">
+            <div class="flex items-center justify-around h-[56px]">
+              <a href="#" class="flex flex-col items-center gap-2 text-text-primary">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12l9-9 9 9M5 10v10a1 1 0 001 1h3a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1h3a1 1 0 001-1V10" /></svg>
+                <span class="text-[10px] font-semibold">Home</span>
+              </a>
+              <a href="#" class="flex flex-col items-center gap-2 text-text-tertiary">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" /></svg>
+                <span class="text-[10px] font-medium">Expeditions</span>
+              </a>
+            </div>
+          </nav>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>

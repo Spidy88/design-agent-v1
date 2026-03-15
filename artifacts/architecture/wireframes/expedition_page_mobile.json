@@ -1,0 +1,218 @@
+{
+  "screen_name": "expedition_page",
+  "viewport": "mobile",
+  "image_width": 375,
+  "image_height": 3400,
+  "elements": [
+    {
+      "type": "nav",
+      "x": 0,
+      "y": 0,
+      "w": 375,
+      "h": 56,
+      "label": "Global nav: logo left, Join Discord right, hamburger",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "container",
+      "x": 0,
+      "y": 56,
+      "w": 375,
+      "h": 240,
+      "label": "Hero: looping video clip (muted, no controls)",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "container",
+      "x": 24,
+      "y": 310,
+      "w": 327,
+      "h": 64,
+      "label": "Title row: expedition title with GitHub icon + share button aligned right",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "text_heading",
+      "x": 24,
+      "y": 310,
+      "w": 260,
+      "h": 64,
+      "label": "Expedition title",
+      "depth": 1,
+      "parent": 2
+    },
+    {
+      "type": "container",
+      "x": 295,
+      "y": 318,
+      "w": 56,
+      "h": 32,
+      "label": "Quick actions: repo icon + share icon",
+      "depth": 1,
+      "parent": 2
+    },
+    {
+      "type": "container",
+      "x": 24,
+      "y": 384,
+      "w": 327,
+      "h": 32,
+      "label": "Topic tag + outcome badge inline",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "container",
+      "x": 24,
+      "y": 428,
+      "w": 327,
+      "h": 40,
+      "label": "Phase journey progress bar: horizontal compact tracker",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "container",
+      "x": 24,
+      "y": 484,
+      "w": 327,
+      "h": 72,
+      "label": "Metadata: squad avatars, dates, reading time",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "container",
+      "x": 0,
+      "y": 580,
+      "w": 375,
+      "h": 1600,
+      "label": "Main article body: full-width with 24px padding. Code blocks horizontally scrollable. Images full-width.",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "text_heading",
+      "x": 24,
+      "y": 580,
+      "w": 327,
+      "h": 40,
+      "label": "Findings heading",
+      "depth": 1,
+      "parent": 8
+    },
+    {
+      "type": "text_body",
+      "x": 24,
+      "y": 640,
+      "w": 327,
+      "h": 400,
+      "label": "Technical write-up",
+      "depth": 1,
+      "parent": 8
+    },
+    {
+      "type": "container",
+      "x": 0,
+      "y": 1060,
+      "w": 375,
+      "h": 180,
+      "label": "Code block: full-width, horizontal scroll for overflow",
+      "depth": 1,
+      "parent": 8
+    },
+    {
+      "type": "text_body",
+      "x": 24,
+      "y": 1260,
+      "w": 327,
+      "h": 300,
+      "label": "More analysis",
+      "depth": 1,
+      "parent": 8
+    },
+    {
+      "type": "image",
+      "x": 0,
+      "y": 1580,
+      "w": 375,
+      "h": 240,
+      "label": "Diagram/screenshot (full-width)",
+      "depth": 1,
+      "parent": 8
+    },
+    {
+      "type": "container",
+      "x": 0,
+      "y": 2220,
+      "w": 375,
+      "h": 220,
+      "label": "Full demo video embed (full-width, with controls)",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "button",
+      "x": 24,
+      "y": 2460,
+      "w": 327,
+      "h": 44,
+      "label": "View Code Repository (repeated at bottom)",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "divider",
+      "x": 24,
+      "y": 2530,
+      "w": 327,
+      "h": 2,
+      "label": "Divider",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "container",
+      "x": 24,
+      "y": 2560,
+      "w": 327,
+      "h": 280,
+      "label": "Related expeditions: stacked small cards",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "container",
+      "x": 0,
+      "y": 2860,
+      "w": 375,
+      "h": 300,
+      "label": "Closing CTA section",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "text_heading",
+      "x": 24,
+      "y": 2900,
+      "w": 327,
+      "h": 48,
+      "label": "CTA headline",
+      "depth": 1,
+      "parent": 17
+    },
+    {
+      "type": "button",
+      "x": 24,
+      "y": 2970,
+      "w": 327,
+      "h": 48,
+      "label": "Join Discord CTA (full width)",
+      "depth": 1,
+      "parent": 17
+    }
+  ]
+}

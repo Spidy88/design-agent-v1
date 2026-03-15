@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HowItWorks — Variants Preview</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,600,700,900&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'gray': { '50': '#F8F8FA', '100': '#F0F0F4', '200': '#E0E0E6', '300': '#CCCCD4', '400': '#9898A4', '500': '#6E6E7C', '600': '#4E4E5A', '700': '#36363E', '800': '#222228', '900': '#141418' },
+            'accent': { '300': '#FFD27A', '400': '#FFC44D', '500': '#FFAE1A', '600': '#E69800', '700': '#B87A00' },
+            'background': '#F8F8FA',
+            'surface': '#FFFFFF',
+            'primary': '#141418',
+            'text-primary': '#141418',
+            'text-secondary': '#6E6E7C',
+            'text-tertiary': '#9898A4',
+            'text-inverse': '#FFFFFF',
+            'border': '#E0E0E6',
+          },
+          fontFamily: {
+            heading: ['Satoshi', 'sans-serif'],
+            body: ['Satoshi', 'sans-serif'],
+            mono: ['Source Code Pro', 'monospace'],
+          },
+          spacing: {
+            '0': '0px', '2': '2px', '4': '4px', '8': '8px', '12': '12px',
+            '16': '16px', '20': '20px', '24': '24px', '32': '32px', '40': '40px',
+            '48': '48px', '64': '64px', '80': '80px', '96': '96px', '128': '128px',
+          },
+          borderRadius: {
+            'none': '0px', 'xs': '4px', 'sm': '8px', 'md': '12px', 'lg': '16px', 'xl': '20px', 'full': '9999px',
+          },
+          boxShadow: {
+            'xs': '0 1px 2px rgba(20,20,24,0.04)',
+            'sm': '0 2px 8px rgba(20,20,24,0.06)',
+            'md': '0 4px 16px rgba(20,20,24,0.08)',
+          },
+        },
+      },
+    }
+  </script>
+  <style>
+    body { font-family: 'Satoshi', sans-serif; background: #E0E0E6; }
+    .preview-frame { background: #FFFFFF; overflow: hidden; }
+    .variant-label {
+      font-family: 'Source Code Pro', monospace;
+      font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase;
+      color: #6E6E7C; padding: 12px 20px; background: #F0F0F4; border-bottom: 1px solid #E0E0E6;
+    }
+    .viewport-label {
+      font-family: 'Source Code Pro', monospace;
+      font-size: 10px; color: #9898A4; text-align: center; padding: 6px;
+    }
+  </style>
+</head>
+<body class="p-32">
+  <div class="max-w-[1400px] mx-auto">
+    <h1 class="font-heading font-black text-3xl text-text-primary mb-4">HowItWorks</h1>
+    <p class="text-sm text-text-secondary mb-32">Expedition lifecycle explanation. 3 layout variants — each at desktop and mobile.</p>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- VARIANT A: Connected Timeline -->
+    <!-- ════════════════════════════════════════ -->
+    <div class="mb-48">
+      <div class="variant-label">Variant A — Connected Timeline</div>
+      <p class="text-xs text-text-tertiary px-20 py-8 bg-surface border-b border-border">Horizontal numbered nodes connected by lines. Clean, sequential, scannable. Vertical on mobile with connecting stems. Optimizes for quick understanding of the linear process.</p>
+      <div class="flex gap-24 p-24 bg-gray-200 rounded-b-md">
+        <!-- Desktop -->
+        <div class="flex-1">
+          <div class="viewport-label">Desktop — 1280px</div>
+          <div class="preview-frame rounded-sm border border-border" style="max-width:1280px;">
+            <section class="w-full bg-surface py-96">
+              <div class="max-w-[1280px] mx-auto px-48">
+                <div class="text-center mb-64">
+                  <h2 class="font-heading font-black text-[39px] tracking-tight text-text-primary mb-12">How an expedition works</h2>
+                  <p class="text-base text-text-secondary max-w-[480px] mx-auto">Seven phases from announcement to published chronicle.</p>
+                </div>
+                <div class="flex items-start gap-4">
+                  <!-- Phase 1 -->
+                  <div class="flex-1 relative">
+                    <div class="absolute top-[20px] left-[50%] w-full h-[2px] bg-gray-200"></div>
+                    <div class="relative flex flex-col items-center text-center">
+                      <div class="w-[40px] h-[40px] rounded-full bg-gray-900 text-text-inverse flex items-center justify-center text-xs font-bold mb-16 relative z-10">01</div>
+                      <h3 class="font-heading font-bold text-sm text-text-primary mb-4">Announcement</h3>
+                      <p class="text-xs text-text-tertiary leading-normal px-8">A new topic is announced. The clock starts.</p>
+                    </div>
+                  </div>
+                  <!-- Phase 2 -->
+                  <div class="flex-1 relative">
+                    <div class="absolute top-[20px] left-[50%] w-full h-[2px] bg-gray-200"></div>
+                    <div class="relative flex flex-col items-center text-center">
+                      <div class="w-[40px] h-[40px] rounded-full bg-gray-900 text-text-inverse flex items-center justify-center text-xs font-bold mb-16 relative z-10">02</div>
+                      <h3 class="font-heading font-bold text-sm text-text-primary mb-4">Team</h3>
+                      <p class="text-xs text-text-tertiary leading-normal px-8">Developers self-organize into a small squad.</p>
+                    </div>
+                  </div>
+                  <!-- Phase 3 -->
+                  <div class="flex-1 relative">
+                    <div class="absolute top-[20px] left-[50%] w-full h-[2px] bg-gray-200"></div>
+                    <div class="relative flex flex-col items-center text-center">
+                      <div class="w-[40px] h-[40px] rounded-full bg-gray-900 text-text-inverse flex items-center justify-center text-xs font-bold mb-16 relative z-10">03</div>
+                      <h3 class="font-heading font-bold text-sm text-text-primary mb-4">Expedition</h3>
+                      <p class="text-xs text-text-tertiary leading-normal px-8">The squad dives into the source code together.</p>
+                    </div>
+                  </div>
+                  <!-- Phase 4 -->
+                  <div class="flex-1 relative">
+                    <div class="absolute top-[20px] left-[50%] w-full h-[2px] bg-gray-200"></div>
+                    <div class="relative flex flex-col items-center text-center">
+                      <div class="w-[40px] h-[40px] rounded-full bg-gray-900 text-text-inverse flex items-center justify-center text-xs font-bold mb-16 relative z-10">04</div>
+                      <h3 class="font-heading font-bold text-sm text-text-primary mb-4">Returns</h3>
+                      <p class="text-xs text-text-tertiary leading-normal px-8">Each member shares raw findings and snippets.</p>
+                    </div>
+                  </div>
+                  <!-- Phase 5 -->
+                  <div class="flex-1 relative">
+                    <div class="absolute top-[20px] left-[50%] w-full h-[2px] bg-gray-200"></div>
+                    <div class="relative flex flex-col items-center text-center">
+                      <div class="w-[40px] h-[40px] rounded-full bg-gray-900 text-text-inverse flex items-center justify-center text-xs font-bold mb-16 relative z-10">05</div>
+                      <h3 class="font-heading font-bold text-sm text-text-primary mb-4">Conclave</h3>
+                      <p class="text-xs text-text-tertiary leading-normal px-8">Squad meets to synthesize a unified understanding.</p>
+                    </div>
+                  </div>
+                  <!-- Phase 6 -->
+                  <div class="flex-1 relative">
+                    <div class="absolute top-[20px] left-[50%] w-full h-[2px] bg-gray-200"></div>
+                    <div class="relative flex flex-col items-center text-center">
+                      <div class="w-[40px] h-[40px] rounded-full bg-gray-900 text-text-inverse flex items-center justify-center text-xs font-bold mb-16 relative z-10">06</div>
+                      <h3 class="font-heading font-bold text-sm text-text-primary mb-4">Voyage</h3>
+                      <p class="text-xs text-text-tertiary leading-normal px-8">Findings distilled into a polished resource.</p>
+                    </div>
+                  </div>
+                  <!-- Phase 7 -->
+                  <div class="flex-1 relative">
+                    <div class="relative flex flex-col items-center text-center">
+                      <div class="w-[40px] h-[40px] rounded-full bg-gray-900 text-text-inverse flex items-center justify-center text-xs font-bold mb-16 relative z-10">07</div>
+                      <h3 class="font-heading font-bold text-sm text-text-primary mb-4">Chronicle</h3>
+                      <p class="text-xs text-text-tertiary leading-normal px-8">Published to the archive — a lasting contribution.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+        <!-- Mobile -->
+        <div class="shrink-0">
+          <div class="viewport-label">Mobile — 375px</div>
+          <div class="preview-frame rounded-sm border border-border" style="width:375px;">
+            <section class="w-full bg-surface py-64">
+              <div class="px-24">
+                <div class="text-center mb-48">
+                  <h2 class="font-heading font-black text-[25px] tracking-tight text-text-primary mb-12">How an expedition works</h2>
+                  <p class="text-sm text-text-secondary">Seven phases from announcement to published chronicle.</p>
+                </div>
+                <!-- Vertical list with stems -->
+                <div class="space-y-0">
+                  <div class="flex gap-16">
+                    <div class="flex flex-col items-center">
+                      <div class="w-[36px] h-[36px] rounded-full bg-gray-900 text-text-inverse flex items-center justify-center text-xs font-bold shrink-0">01</div>
+                      <div class="w-[2px] flex-1 bg-gray-200 my-4"></div>
+                    </div>
+                    <div class="pb-24"><h3 class="font-heading font-bold text-sm text-text-primary mb-2">Announcement</h3><p class="text-sm text-text-secondary leading-normal">A new topic is announced. The clock starts.</p></div>
+                  </div>
+                  <div class="flex gap-16">
+                    <div class="flex flex-col items-center">
+                      <div class="w-[36px] h-[36px] rounded-full bg-gray-900 text-text-inverse flex items-center justify-center text-xs font-bold shrink-0">02</div>
+                      <div class="w-[2px] flex-1 bg-gray-200 my-4"></div>
+                    </div>
+                    <div class="pb-24"><h3 class="font-heading font-bold text-sm text-text-primary mb-2">Team</h3><p class="text-sm text-text-secondary leading-normal">Developers self-organize into a small squad.</p></div>
+                  </div>
+                  <div class="flex gap-16">
+                    <div class="flex flex-col items-center">
+                      <div class="w-[36px] h-[36px] rounded-full bg-gray-900 text-text-inverse flex items-center justify-center text-xs font-bold shrink-0">03</div>
+                      <div class="w-[2px] flex-1 bg-gray-200 my-4"></div>
+                    </div>
+                    <div class="pb-24"><h3 class="font-heading font-bold text-sm text-text-primary mb-2">Expedition</h3><p class="text-sm text-text-secondary leading-normal">The squad dives into the source code together.</p></div>
+                  </div>
+                  <div class="flex gap-16">
+                    <div class="flex flex-col items-center">
+                      <div class="w-[36px] h-[36px] rounded-full bg-gray-900 text-text-inverse flex items-center justify-center text-xs font-bold shrink-0">04</div>
+                      <div class="w-[2px] flex-1 bg-gray-200 my-4"></div>
+                    </div>
+                    <div class="pb-24"><h3 class="font-heading font-bold text-sm text-text-primary mb-2">Returns</h3><p class="text-sm text-text-secondary leading-normal">Each member shares raw findings and snippets.</p></div>
+                  </div>
+                  <div class="flex gap-16">
+                    <div class="flex flex-col items-center">
+                      <div class="w-[36px] h-[36px] rounded-full bg-gray-900 text-text-inverse flex items-center justify-center text-xs font-bold shrink-0">05</div>
+                      <div class="w-[2px] flex-1 bg-gray-200 my-4"></div>
+                    </div>
+                    <div class="pb-24"><h3 class="font-heading font-bold text-sm text-text-primary mb-2">Conclave</h3><p class="text-sm text-text-secondary leading-normal">Squad meets to synthesize a unified understanding.</p></div>
+                  </div>
+                  <div class="flex gap-16">
+                    <div class="flex flex-col items-center">
+                      <div class="w-[36px] h-[36px] rounded-full bg-gray-900 text-text-inverse flex items-center justify-center text-xs font-bold shrink-0">06</div>
+                      <div class="w-[2px] flex-1 bg-gray-200 my-4"></div>
+                    </div>
+                    <div class="pb-24"><h3 class="font-heading font-bold text-sm text-text-primary mb-2">Voyage</h3><p class="text-sm text-text-secondary leading-normal">Findings distilled into a polished resource.</p></div>
+                  </div>
+                  <div class="flex gap-16">
+                    <div class="flex flex-col items-center">
+                      <div class="w-[36px] h-[36px] rounded-full bg-gray-900 text-text-inverse flex items-center justify-center text-xs font-bold shrink-0">07</div>
+                    </div>
+                    <div class="pb-24"><h3 class="font-heading font-bold text-sm text-text-primary mb-2">Chronicle</h3><p class="text-sm text-text-secondary leading-normal">Published to the archive — a lasting contribution.</p></div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- VARIANT B: Numbered Cards Grid -->
+    <!-- ════════════════════════════════════════ -->
+    <div class="mb-48">
+      <div class="variant-label">Variant B — Numbered Cards Grid</div>
+      <p class="text-xs text-text-tertiary px-20 py-8 bg-surface border-b border-border">Each phase gets its own card with a large number and description. More visual weight per phase, easier to scan. 4-3 split on desktop, vertical stack on mobile. Better if you want each phase to feel like a distinct moment.</p>
+      <div class="flex gap-24 p-24 bg-gray-200 rounded-b-md">
+        <!-- Desktop -->
+        <div class="flex-1">
+          <div class="viewport-label">Desktop — 1280px</div>
+          <div class="preview-frame rounded-sm border border-border" style="max-width:1280px;">
+            <section class="w-full bg-background py-96">
+              <div class="max-w-[1280px] mx-auto px-48">
+                <div class="text-center mb-64">
+                  <h2 class="font-heading font-black text-[39px] tracking-tight text-text-primary mb-12">How an expedition works</h2>
+                  <p class="text-base text-text-secondary max-w-[480px] mx-auto">Seven phases from announcement to published chronicle.</p>
+                </div>
+                <!-- Row 1: 4 cards -->
+                <div class="grid grid-cols-4 gap-16 mb-16">
+                  <div class="bg-surface border border-border rounded-md p-24">
+                    <span class="font-heading font-black text-[31px] text-gray-200 leading-none">01</span>
+                    <h3 class="font-heading font-bold text-sm text-text-primary mt-12 mb-8">Announcement</h3>
+                    <p class="text-xs text-text-tertiary leading-normal">A new topic is announced to the community.</p>
+                  </div>
+                  <div class="bg-surface border border-border rounded-md p-24">
+                    <span class="font-heading font-black text-[31px] text-gray-200 leading-none">02</span>
+                    <h3 class="font-heading font-bold text-sm text-text-primary mt-12 mb-8">Team</h3>
+                    <p class="text-xs text-text-tertiary leading-normal">Developers self-organize into a small squad.</p>
+                  </div>
+                  <div class="bg-surface border border-border rounded-md p-24">
+                    <span class="font-heading font-black text-[31px] text-gray-200 leading-none">03</span>
+                    <h3 class="font-heading font-bold text-sm text-text-primary mt-12 mb-8">Expedition</h3>
+                    <p class="text-xs text-text-tertiary leading-normal">The squad dives into the source code together.</p>
+                  </div>
+                  <div class="bg-surface border border-border rounded-md p-24">
+                    <span class="font-heading font-black text-[31px] text-gray-200 leading-none">04</span>
+                    <h3 class="font-heading font-bold text-sm text-text-primary mt-12 mb-8">Returns</h3>
+                    <p class="text-xs text-text-tertiary leading-normal">Each member shares raw findings and snippets.</p>
+                  </div>
+                </div>
+                <!-- Row 2: 3 cards centered -->
+                <div class="grid grid-cols-4 gap-16">
+                  <div class="col-start-1 bg-surface border border-border rounded-md p-24">
+                    <span class="font-heading font-black text-[31px] text-gray-200 leading-none">05</span>
+                    <h3 class="font-heading font-bold text-sm text-text-primary mt-12 mb-8">Conclave</h3>
+                    <p class="text-xs text-text-tertiary leading-normal">Squad synthesizes findings into unified understanding.</p>
+                  </div>
+                  <div class="bg-surface border border-border rounded-md p-24">
+                    <span class="font-heading font-black text-[31px] text-gray-200 leading-none">06</span>
+                    <h3 class="font-heading font-bold text-sm text-text-primary mt-12 mb-8">Voyage</h3>
+                    <p class="text-xs text-text-tertiary leading-normal">Findings distilled into a polished learning resource.</p>
+                  </div>
+                  <div class="bg-surface border border-border rounded-md p-24">
+                    <span class="font-heading font-black text-[31px] text-accent-500 leading-none">07</span>
+                    <h3 class="font-heading font-bold text-sm text-text-primary mt-12 mb-8">Chronicle</h3>
+                    <p class="text-xs text-text-tertiary leading-normal">Published to the archive — a lasting contribution.</p>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+        <!-- Mobile -->
+        <div class="shrink-0">
+          <div class="viewport-label">Mobile — 375px</div>
+          <div class="preview-frame rounded-sm border border-border" style="width:375px;">
+            <section class="w-full bg-background py-64">
+              <div class="px-24">
+                <div class="text-center mb-40">
+                  <h2 class="font-heading font-black text-[25px] tracking-tight text-text-primary mb-12">How an expedition works</h2>
+                  <p class="text-sm text-text-secondary">Seven phases from announcement to published chronicle.</p>
+                </div>
+                <div class="space-y-12">
+                  <div class="bg-surface border border-border rounded-md p-20 flex gap-16 items-start">
+                    <span class="font-heading font-black text-[25px] text-gray-200 leading-none shrink-0 w-[36px]">01</span>
+                    <div><h3 class="font-heading font-bold text-sm text-text-primary mb-4">Announcement</h3><p class="text-xs text-text-tertiary leading-normal">A new topic is announced to the community.</p></div>
+                  </div>
+                  <div class="bg-surface border border-border rounded-md p-20 flex gap-16 items-start">
+                    <span class="font-heading font-black text-[25px] text-gray-200 leading-none shrink-0 w-[36px]">02</span>
+                    <div><h3 class="font-heading font-bold text-sm text-text-primary mb-4">Team</h3><p class="text-xs text-text-tertiary leading-normal">Developers self-organize into a small squad.</p></div>
+                  </div>
+                  <div class="bg-surface border border-border rounded-md p-20 flex gap-16 items-start">
+                    <span class="font-heading font-black text-[25px] text-gray-200 leading-none shrink-0 w-[36px]">03</span>
+                    <div><h3 class="font-heading font-bold text-sm text-text-primary mb-4">Expedition</h3><p class="text-xs text-text-tertiary leading-normal">The squad dives into the source code together.</p></div>
+                  </div>
+                  <div class="bg-surface border border-border rounded-md p-20 flex gap-16 items-start">
+                    <span class="font-heading font-black text-[25px] text-gray-200 leading-none shrink-0 w-[36px]">04</span>
+                    <div><h3 class="font-heading font-bold text-sm text-text-primary mb-4">Returns</h3><p class="text-xs text-text-tertiary leading-normal">Each member shares raw findings and snippets.</p></div>
+                  </div>
+                  <div class="bg-surface border border-border rounded-md p-20 flex gap-16 items-start">
+                    <span class="font-heading font-black text-[25px] text-gray-200 leading-none shrink-0 w-[36px]">05</span>
+                    <div><h3 class="font-heading font-bold text-sm text-text-primary mb-4">Conclave</h3><p class="text-xs text-text-tertiary leading-normal">Squad synthesizes findings into unified understanding.</p></div>
+                  </div>
+                  <div class="bg-surface border border-border rounded-md p-20 flex gap-16 items-start">
+                    <span class="font-heading font-black text-[25px] text-gray-200 leading-none shrink-0 w-[36px]">06</span>
+                    <div><h3 class="font-heading font-bold text-sm text-text-primary mb-4">Voyage</h3><p class="text-xs text-text-tertiary leading-normal">Findings distilled into a polished learning resource.</p></div>
+                  </div>
+                  <div class="bg-surface border border-border rounded-md p-20 flex gap-16 items-start">
+                    <span class="font-heading font-black text-[25px] text-accent-500 leading-none shrink-0 w-[36px]">07</span>
+                    <div><h3 class="font-heading font-bold text-sm text-text-primary mb-4">Chronicle</h3><p class="text-xs text-text-tertiary leading-normal">Published to the archive — a lasting contribution.</p></div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- VARIANT C: Compact Inline List -->
+    <!-- ════════════════════════════════════════ -->
+    <div class="mb-48">
+      <div class="variant-label">Variant C — Compact Inline List</div>
+      <p class="text-xs text-text-tertiary px-20 py-8 bg-surface border-b border-border">Minimal footprint. Phases listed as a tight, left-aligned numbered list inside a contained block. No cards, no timeline graphics — just clean text with a dark container. For when the section shouldn't dominate the page.</p>
+      <div class="flex gap-24 p-24 bg-gray-200 rounded-b-md">
+        <!-- Desktop -->
+        <div class="flex-1">
+          <div class="viewport-label">Desktop — 1280px</div>
+          <div class="preview-frame rounded-sm border border-border" style="max-width:1280px;">
+            <section class="w-full bg-background py-96">
+              <div class="max-w-[1280px] mx-auto px-48">
+                <div class="flex gap-64 items-start">
+                  <div class="flex-1 max-w-[400px]">
+                    <h2 class="font-heading font-black text-[39px] tracking-tight text-text-primary mb-12">How an expedition works</h2>
+                    <p class="text-base text-text-secondary leading-relaxed">Every expedition follows the same seven-phase structure — from the first announcement to a published chronicle that lives forever.</p>
+                  </div>
+                  <div class="flex-1 bg-gray-900 rounded-md p-40">
+                    <div class="space-y-20">
+                      <div class="flex items-baseline gap-16">
+                        <span class="text-accent-500 font-mono text-sm font-semibold shrink-0 w-[24px]">01</span>
+                        <div><span class="text-text-inverse font-semibold text-sm">Announcement</span><span class="text-gray-400 text-sm"> — A new topic is announced</span></div>
+                      </div>
+                      <div class="flex items-baseline gap-16">
+                        <span class="text-accent-500 font-mono text-sm font-semibold shrink-0 w-[24px]">02</span>
+                        <div><span class="text-text-inverse font-semibold text-sm">Team</span><span class="text-gray-400 text-sm"> — Developers form a small squad</span></div>
+                      </div>
+                      <div class="flex items-baseline gap-16">
+                        <span class="text-accent-500 font-mono text-sm font-semibold shrink-0 w-[24px]">03</span>
+                        <div><span class="text-text-inverse font-semibold text-sm">Expedition</span><span class="text-gray-400 text-sm"> — Deep dive into the source code</span></div>
+                      </div>
+                      <div class="flex items-baseline gap-16">
+                        <span class="text-accent-500 font-mono text-sm font-semibold shrink-0 w-[24px]">04</span>
+                        <div><span class="text-text-inverse font-semibold text-sm">Returns</span><span class="text-gray-400 text-sm"> — Raw findings shared</span></div>
+                      </div>
+                      <div class="flex items-baseline gap-16">
+                        <span class="text-accent-500 font-mono text-sm font-semibold shrink-0 w-[24px]">05</span>
+                        <div><span class="text-text-inverse font-semibold text-sm">Conclave</span><span class="text-gray-400 text-sm"> — Squad synthesizes understanding</span></div>
+                      </div>
+                      <div class="flex items-baseline gap-16">
+                        <span class="text-accent-500 font-mono text-sm font-semibold shrink-0 w-[24px]">06</span>
+                        <div><span class="text-text-inverse font-semibold text-sm">Voyage</span><span class="text-gray-400 text-sm"> — Polished into a resource</span></div>
+                      </div>
+                      <div class="flex items-baseline gap-16">
+                        <span class="text-accent-500 font-mono text-sm font-semibold shrink-0 w-[24px]">07</span>
+                        <div><span class="text-text-inverse font-semibold text-sm">Chronicle</span><span class="text-gray-400 text-sm"> — Published to the archive</span></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+        <!-- Mobile -->
+        <div class="shrink-0">
+          <div class="viewport-label">Mobile — 375px</div>
+          <div class="preview-frame rounded-sm border border-border" style="width:375px;">
+            <section class="w-full bg-background py-64">
+              <div class="px-24">
+                <h2 class="font-heading font-black text-[25px] tracking-tight text-text-primary mb-8">How an expedition works</h2>
+                <p class="text-sm text-text-secondary leading-relaxed mb-24">Every expedition follows seven phases — from announcement to published chronicle.</p>
+                <div class="bg-gray-900 rounded-md p-24">
+                  <div class="space-y-16">
+                    <div class="flex items-baseline gap-12">
+                      <span class="text-accent-500 font-mono text-xs font-semibold shrink-0 w-[20px]">01</span>
+                      <div><span class="text-text-inverse font-semibold text-sm">Announcement</span><span class="text-gray-400 text-xs"> — Topic announced</span></div>
+                    </div>
+                    <div class="flex items-baseline gap-12">
+                      <span class="text-accent-500 font-mono text-xs font-semibold shrink-0 w-[20px]">02</span>
+                      <div><span class="text-text-inverse font-semibold text-sm">Team</span><span class="text-gray-400 text-xs"> — Squad forms</span></div>
+                    </div>
+                    <div class="flex items-baseline gap-12">
+                      <span class="text-accent-500 font-mono text-xs font-semibold shrink-0 w-[20px]">03</span>
+                      <div><span class="text-text-inverse font-semibold text-sm">Expedition</span><span class="text-gray-400 text-xs"> — Source code deep dive</span></div>
+                    </div>
+                    <div class="flex items-baseline gap-12">
+                      <span class="text-accent-500 font-mono text-xs font-semibold shrink-0 w-[20px]">04</span>
+                      <div><span class="text-text-inverse font-semibold text-sm">Returns</span><span class="text-gray-400 text-xs"> — Findings shared</span></div>
+                    </div>
+                    <div class="flex items-baseline gap-12">
+                      <span class="text-accent-500 font-mono text-xs font-semibold shrink-0 w-[20px]">05</span>
+                      <div><span class="text-text-inverse font-semibold text-sm">Conclave</span><span class="text-gray-400 text-xs"> — Synthesis</span></div>
+                    </div>
+                    <div class="flex items-baseline gap-12">
+                      <span class="text-accent-500 font-mono text-xs font-semibold shrink-0 w-[20px]">06</span>
+                      <div><span class="text-text-inverse font-semibold text-sm">Voyage</span><span class="text-gray-400 text-xs"> — Polished resource</span></div>
+                    </div>
+                    <div class="flex items-baseline gap-12">
+                      <span class="text-accent-500 font-mono text-xs font-semibold shrink-0 w-[20px]">07</span>
+                      <div><span class="text-text-inverse font-semibold text-sm">Chronicle</span><span class="text-gray-400 text-xs"> — Published</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>

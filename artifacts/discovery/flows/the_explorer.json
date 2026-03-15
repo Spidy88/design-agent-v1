@@ -1,0 +1,38 @@
+{
+  "flow_name": "The Explorer",
+  "description": "A visitor arrives on an expedition write-up via search or social share, consumes content, and optionally discovers more content or joins the community.",
+  "trigger": "Visitor arrives directly on an expedition page via external link.",
+  "persona": "The Curious Observer",
+  "steps": [
+    {
+      "step": 1,
+      "screen": "Expedition Page \u2014 Top",
+      "user_action": "Arrives on expedition write-up",
+      "system_response": "Displays title, topic overview, key findings, embedded code, and demo video. Global nav with Join Discord CTA visible.",
+      "next_screen": "Expedition Page \u2014 Scroll",
+      "notes": "This may be their first and only impression of the community. The quality of this page IS the pitch."
+    },
+    {
+      "step": 2,
+      "screen": "Expedition Page \u2014 Scroll",
+      "user_action": "Reads findings, watches demo, explores code",
+      "system_response": "Below-the-fold phase journey breakdown available via expand/tab. Audio player if narration available.",
+      "next_screen": "Expedition Page \u2014 Bottom",
+      "notes": "Let them go as deep as they want. Don't interrupt with pop-ups or CTAs mid-content."
+    },
+    {
+      "step": 3,
+      "screen": "Expedition Page \u2014 Bottom",
+      "user_action": "Finishes reading",
+      "system_response": "Related expedition cards, link to full archive, and Join Discord CTA.",
+      "next_screen": "Another Expedition Page or Archive or Discord",
+      "notes": "Give them a next action. Read more, browse all, or join."
+    }
+  ],
+  "success_state": "Visitor reads the full write-up and either explores more content or joins Discord.",
+  "error_states": [
+    "Visitor bounces quickly \u2014 content didn't match what they searched for. Acceptable, and good SEO/titles help reduce this.",
+    "Code blocks are unreadable on mobile \u2014 must be handled with horizontal scroll or collapsible code sections.",
+    "No related content to show (early days with 1-2 expeditions) \u2014 fall back to landing page link and Join CTA."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Unreal Expeditions",
+  "created": "2026-03-08T11:23:22.395419",
+  "current_stage": "page_assembly",
+  "stages_completed": [
+    {
+      "stage": "discovery",
+      "completed": "2026-03-08T15:02:31.998390",
+      "notes": "Discovery complete. Brief approved with 12 features and 4 user flows."
+    },
+    {
+      "stage": "information_architecture",
+      "completed": "2026-03-08T19:55:27.084234",
+      "notes": "IA complete. 3 screens approved with responsive strategies defined."
+    },
+    {
+      "stage": "style_direction",
+      "completed": "2026-03-08T22:03:10.152881",
+      "notes": "Style direction 'Wayfinder Evolved' selected. Tailwind config generated."
+    },
+    {
+      "stage": "component_generation",
+      "completed": "2026-03-12T20:20:25.489056",
+      "notes": "Component generation complete. 20 components approved."
+    }
+  ],
+  "version": "0.1.0"
+}

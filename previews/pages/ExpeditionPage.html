@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Expedition Page — Full Assembly Preview</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,600,700,900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'gray': { '50': '#F8F8FA', '100': '#F0F0F4', '200': '#E0E0E6', '300': '#CCCCD4', '400': '#9898A4', '500': '#6E6E7C', '600': '#4E4E5A', '700': '#36363E', '800': '#222228', '900': '#141418' },
+            'accent': { '300': '#FFD27A', '400': '#FFC44D', '500': '#FFAE1A', '600': '#E69800', '700': '#B87A00' },
+            'background': '#F8F8FA', 'surface': '#FFFFFF', 'primary': '#141418', 'primary-hover': '#222228',
+            'text-primary': '#141418', 'text-secondary': '#6E6E7C', 'text-tertiary': '#9898A4', 'text-inverse': '#FFFFFF',
+            'border': '#E0E0E6',
+          },
+          fontFamily: { heading: ['Satoshi', 'sans-serif'], body: ['Satoshi', 'sans-serif'], mono: ['Source Code Pro', 'monospace'] },
+          spacing: { '0':'0px','2':'2px','4':'4px','8':'8px','12':'12px','16':'16px','20':'20px','24':'24px','32':'32px','40':'40px','48':'48px','64':'64px','80':'80px','96':'96px','128':'128px' },
+          borderRadius: { 'none':'0px','xs':'4px','sm':'8px','md':'12px','lg':'16px','xl':'20px','full':'9999px' },
+          boxShadow: { 'xs':'0 1px 2px rgba(20,20,24,0.04)','sm':'0 2px 8px rgba(20,20,24,0.06)','md':'0 4px 16px rgba(20,20,24,0.08)','lg':'0 12px 40px rgba(20,20,24,0.1)' },
+        },
+      },
+    }
+  </script>
+  <style>
+    body { font-family: 'Satoshi', sans-serif; background: #E0E0E6; margin: 0; }
+    .preview-frame { background: #F8F8FA; overflow: hidden; box-shadow: 0 4px 16px rgba(20,20,24,0.08); }
+    .page-label { font-family: 'Source Code Pro', monospace; font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: #141418; font-weight: 600; }
+    .viewport-label { font-family: 'Source Code Pro', monospace; font-size: 10px; color: #9898A4; text-align: center; padding: 8px; }
+    .placeholder-img { background: linear-gradient(135deg, #222228 0%, #36363E 50%, #222228 100%); display: flex; align-items: center; justify-content: center; color: #6E6E7C; font-size: 11px; font-family: 'Source Code Pro', monospace; }
+  </style>
+</head>
+<body class="p-32">
+  <div class="max-w-[1500px] mx-auto">
+    <div class="mb-24">
+      <span class="page-label">Stage 5 — Expedition Page Assembly</span>
+      <p class="text-sm text-text-secondary mt-4">Route: /expeditions/:slug &nbsp;|&nbsp; Strategy: reflow &nbsp;|&nbsp; Components: NavBar, StatusElement(collapsed), HeroVideo, ExpeditionHeader, PhaseProgressBar, SquadMetadata, ArticleBody, CodeBlock, VideoEmbed, RelatedExpeditions, JoinCTA</p>
+    </div>
+
+    <div class="flex gap-32 items-start">
+
+      <!-- ═══════════════════════════════════════ -->
+      <!-- DESKTOP -->
+      <!-- ═══════════════════════════════════════ -->
+      <div class="flex-1">
+        <div class="viewport-label">Desktop — 1280px</div>
+        <div class="preview-frame rounded-md border border-border" style="max-width:1280px;">
+
+          <!-- NavBar -->
+          <nav class="w-full bg-surface border-b border-border">
+            <div class="max-w-[1280px] mx-auto px-48 flex items-center justify-between h-[64px]">
+              <a href="/" class="font-heading font-black text-xl text-text-primary tracking-tight">Unreal Expeditions</a>
+              <div class="flex items-center gap-32">
+                <a href="/expeditions" class="text-sm font-medium text-text-secondary hover:text-text-primary transition-colors">Expeditions</a>
+                <button class="bg-primary text-text-inverse text-sm font-semibold px-20 py-8 rounded-sm">Join Discord</button>
+              </div>
+            </div>
+          </nav>
+
+          <!-- StatusElement — Collapsed -->
+          <div class="w-full bg-gray-900 text-text-inverse">
+            <div class="max-w-[1280px] mx-auto px-48 flex items-center justify-between h-[40px]">
+              <div class="flex items-center gap-12 text-xs font-medium">
+                <span class="text-accent-500 font-semibold uppercase tracking-wide">Expedition</span>
+                <span class="text-gray-400">&middot;</span>
+                <a href="#" class="text-gray-300 hover:text-text-inverse transition-colors">Unreal Engine Replication Graph</a>
+              </div>
+              <span class="text-xs text-gray-400">4 days remaining</span>
+            </div>
+          </div>
+
+          <!-- HeroVideo -->
+          <div class="w-full relative" style="aspect-ratio: 3/1;">
+            <div class="absolute inset-0 placeholder-img"><span>Looping hero video — 3:1</span></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-gray-900/40 to-transparent"></div>
+          </div>
+
+          <!-- Article content area -->
+          <div class="max-w-[720px] mx-auto px-48 py-48">
+
+            <!-- ExpeditionHeader -->
+            <div class="space-y-16 mb-16">
+              <div class="flex items-center gap-8">
+                <span class="inline-flex items-center px-12 py-4 rounded-full text-xs font-semibold bg-gray-100 text-text-secondary">Networking</span>
+                <span class="inline-flex items-center px-12 py-4 rounded-full text-xs font-semibold" style="background: rgba(255,174,26,0.1); color: #B87A00;">Chronicle Published</span>
+              </div>
+              <div class="flex items-start justify-between gap-16">
+                <h1 class="font-heading font-black text-[39px] tracking-tight text-text-primary leading-tight">Understanding the Replication Graph</h1>
+                <div class="flex items-center gap-8 shrink-0 pt-8">
+                  <a href="#" class="p-8 rounded-sm text-text-tertiary hover:text-text-primary hover:bg-gray-100 transition-colors">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                  </a>
+                  <button class="p-8 rounded-sm text-text-tertiary hover:text-text-primary hover:bg-gray-100 transition-colors">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v8a2 2 0 002 2h12a2 2 0 002-2v-8M16 6l-4-4-4 4M12 2v13"/></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- PhaseProgressBar — Variant C -->
+            <div class="py-24">
+              <div class="bg-gray-900 rounded-md px-24 py-16">
+                <div class="flex items-center gap-4 mb-12">
+                  <div class="h-[3px] flex-1 rounded-full bg-accent-500"></div>
+                  <div class="h-[3px] flex-1 rounded-full bg-accent-500"></div>
+                  <div class="h-[3px] flex-1 rounded-full bg-accent-500"></div>
+                  <div class="h-[3px] flex-1 rounded-full bg-accent-500"></div>
+                  <div class="h-[3px] flex-1 rounded-full bg-accent-500"></div>
+                  <div class="h-[3px] flex-1 rounded-full bg-accent-500"></div>
+                  <div class="h-[3px] flex-1 rounded-full bg-accent-500"></div>
+                </div>
+                <div class="flex items-center justify-between">
+                  <div class="flex items-center gap-16 text-xs font-medium text-gray-500">
+                    <span>Announcement</span>
+                    <span>Team</span>
+                    <span>Expedition</span>
+                    <span>Returns</span>
+                    <span>Conclave</span>
+                    <span>Voyage</span>
+                    <span class="font-bold text-accent-500">Chronicle</span>
+                  </div>
+                  <span class="text-xs text-gray-500 font-mono shrink-0 ml-16">7/7</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- SquadMetadata -->
+            <div class="flex items-center gap-24 py-16 border-y border-border mb-40">
+              <div class="flex items-center gap-8">
+                <div class="flex items-center">
+                  <div class="w-[32px] h-[32px] rounded-full bg-gray-200 flex items-center justify-center text-xs font-semibold text-text-secondary border-2 border-surface">NF</div>
+                  <div class="w-[32px] h-[32px] rounded-full bg-gray-200 flex items-center justify-center text-xs font-semibold text-text-secondary -ml-[6px] border-2 border-surface">AK</div>
+                  <div class="w-[32px] h-[32px] rounded-full bg-gray-200 flex items-center justify-center text-xs font-semibold text-text-secondary -ml-[6px] border-2 border-surface">JR</div>
+                </div>
+                <span class="text-sm text-text-secondary">Nick F., Alex K., Jordan R.</span>
+              </div>
+              <div class="w-[1px] h-[20px] bg-border"></div>
+              <div class="flex items-center gap-12 text-sm text-text-tertiary">
+                <span>Jan 15 — Feb 12, 2026</span><span>&middot;</span><span>18 min read</span>
+              </div>
+            </div>
+
+            <!-- ArticleBody -->
+            <article class="space-y-24">
+              <h2 class="font-heading font-black text-[31px] text-text-primary tracking-tight mt-48 mb-16">What is the Replication Graph?</h2>
+              <p class="text-base text-text-secondary leading-relaxed">The Replication Graph is Unreal Engine's system for managing network relevancy at scale. Instead of iterating over all actors for each connection every frame, it organizes actors into spatial and logical groups that can be evaluated more efficiently.</p>
+              <p class="text-base text-text-secondary leading-relaxed">This becomes critical when your game has <strong class="font-semibold text-text-primary">thousands of replicated actors</strong> — the default relevancy checks simply can't keep up.</p>
+
+              <h3 class="font-heading font-bold text-xl text-text-primary tracking-tight mt-40 mb-12">The Node Architecture</h3>
+              <p class="text-base text-text-secondary leading-relaxed">At its core, the Replication Graph is built on a node hierarchy. Each <code class="font-mono text-sm bg-gray-100 px-4 py-2 rounded-xs">UReplicationGraphNode</code> is responsible for a group of actors.</p>
+
+              <!-- CodeBlock -->
+              <div class="my-24 rounded-md border border-border overflow-hidden bg-gray-900">
+                <div class="flex items-center justify-between px-16 py-8 bg-gray-800 border-b border-gray-700">
+                  <div class="flex items-center gap-8">
+                    <span class="text-xs font-mono text-gray-400">ReplicationGraph.h</span>
+                    <span class="text-xs font-mono text-gray-500 uppercase">cpp</span>
+                  </div>
+                  <button class="text-xs text-gray-400 hover:text-gray-200 font-mono">Copy</button>
+                </div>
+                <div class="overflow-x-auto">
+                  <pre class="p-16 text-sm font-mono leading-relaxed text-gray-100 whitespace-pre"><code>class UReplicationGraphNode : public UObject
+{
+    virtual void GatherActorListsForConnection(
+        const FConnectionGatherActorListParameters&amp; Params
+    );
+
+    TArray&lt;UReplicationGraphNode*&gt; ChildNodes;
+};</code></pre>
+                </div>
+              </div>
+
+              <p class="text-base text-text-secondary leading-relaxed">The key insight is that nodes can <a href="#" class="text-accent-700 underline underline-offset-2 hover:text-accent-600">short-circuit evaluation</a> — if a spatial node determines a connection is too far away, it skips all child nodes entirely.</p>
+
+              <blockquote class="border-l-[3px] border-accent-500 pl-20 py-4 text-text-secondary italic">"The Replication Graph was built for Fortnite's Battle Royale mode, where 100 players and thousands of actors made the old system untenable."</blockquote>
+
+              <!-- VideoEmbed -->
+              <figure class="my-32">
+                <div class="w-full rounded-md overflow-hidden bg-gray-900 border border-border" style="aspect-ratio: 16/9;">
+                  <div class="w-full h-full placeholder-img flex-col gap-8" style="display:flex; flex-direction:column;">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="24" fill="rgba(255,255,255,0.1)"/><path d="M20 16l12 8-12 8V16z" fill="rgba(255,255,255,0.6)"/></svg>
+                    <span>Demo video — 16:9</span>
+                  </div>
+                </div>
+                <figcaption class="mt-8 text-sm text-text-tertiary text-center">Profiler comparison: default relevancy vs. Replication Graph with 2,000 actors</figcaption>
+              </figure>
+
+              <h3 class="font-heading font-bold text-xl text-text-primary tracking-tight mt-40 mb-12">Performance Impact</h3>
+              <p class="text-base text-text-secondary leading-relaxed">In our testing with a 64-player scenario and 3,200 replicated actors, the Replication Graph reduced server-side replication CPU time by approximately 78%.</p>
+              <ul class="text-base text-text-secondary leading-relaxed list-disc pl-24 space-y-8">
+                <li>Default relevancy: ~4.2ms per frame</li>
+                <li>Replication Graph (spatial only): ~1.1ms per frame</li>
+                <li>Replication Graph (spatial + always relevant): ~0.9ms per frame</li>
+              </ul>
+            </article>
+
+            <!-- RelatedExpeditions -->
+            <div class="py-48 border-t border-border mt-48">
+              <h2 class="font-heading font-black text-2xl tracking-tight text-text-primary mb-24">Related expeditions</h2>
+              <div class="grid grid-cols-2 gap-24">
+                <a href="#" class="group block bg-surface rounded-md border border-border hover:shadow-md transition-all overflow-hidden">
+                  <div class="aspect-[16/9] placeholder-img"><span>Thumbnail</span></div>
+                  <div class="p-20 space-y-12">
+                    <div class="flex items-center gap-8">
+                      <span class="text-xs font-semibold uppercase tracking-wide text-accent-600">Networking</span>
+                      <span class="text-xs text-text-tertiary">&middot;</span>
+                      <span class="text-xs text-text-tertiary">Chronicle</span>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-text-primary leading-snug group-hover:text-accent-600 transition-colors">NetDriver Deep Dive</h3>
+                    <p class="text-sm text-text-secondary leading-normal">How Unreal Engine manages network connections at the lowest level.</p>
+                  </div>
+                </a>
+                <a href="#" class="group block bg-surface rounded-md border border-border hover:shadow-md transition-all overflow-hidden">
+                  <div class="aspect-[16/9] placeholder-img"><span>Thumbnail</span></div>
+                  <div class="p-20 space-y-12">
+                    <div class="flex items-center gap-8">
+                      <span class="text-xs font-semibold uppercase tracking-wide text-accent-600">Gameplay</span>
+                      <span class="text-xs text-text-tertiary">&middot;</span>
+                      <span class="text-xs text-text-tertiary">Voyage</span>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-text-primary leading-snug group-hover:text-accent-600 transition-colors">Character Movement Internals</h3>
+                    <p class="text-sm text-text-secondary leading-normal">The prediction and correction pipeline in UCharacterMovementComponent.</p>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- JoinCTA -->
+          <section class="w-full bg-gray-900 text-text-inverse py-96">
+            <div class="max-w-[640px] mx-auto px-48 text-center">
+              <h2 class="font-heading font-black text-[39px] tracking-tight mb-16">Ready to go deep?</h2>
+              <p class="text-lg text-gray-300 leading-relaxed mb-32">Join a community of developers who take the time to truly understand how Unreal Engine works.</p>
+              <button class="inline-flex items-center gap-8 bg-accent-500 text-gray-900 font-semibold text-base px-32 py-12 rounded-sm">
+                Join Discord
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6.5 3.5L11 8l-4.5 4.5" stroke="currentColor" stroke-width="2" /></svg>
+              </button>
+            </div>
+          </section>
+
+        </div>
+      </div>
+
+      <!-- ═══════════════════════════════════════ -->
+      <!-- MOBILE -->
+      <!-- ═══════════════════════════════════════ -->
+      <div class="shrink-0">
+        <div class="viewport-label">Mobile — 375px</div>
+        <div class="preview-frame rounded-md border border-border" style="width:375px;">
+
+          <!-- NavBar -->
+          <nav class="w-full bg-surface border-b border-border">
+            <div class="px-24 flex items-center justify-between h-[64px]">
+              <a href="/" class="font-heading font-black text-xl text-text-primary tracking-tight">Unreal Expeditions</a>
+              <button class="bg-primary text-text-inverse text-xs font-semibold px-16 py-8 rounded-sm">Join Discord</button>
+            </div>
+          </nav>
+
+          <!-- StatusElement — Collapsed -->
+          <div class="w-full bg-gray-900 text-text-inverse">
+            <div class="px-24 flex items-center justify-between h-[40px]">
+              <div class="flex items-center gap-12 text-xs font-medium">
+                <span class="text-accent-500 font-semibold uppercase tracking-wide">Expedition</span>
+                <span class="text-gray-400">&middot;</span>
+                <span class="text-gray-300 truncate max-w-[160px]">Replication Graph</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- HeroVideo -->
+          <div class="w-full relative" style="aspect-ratio: 21/9;">
+            <div class="absolute inset-0 placeholder-img"><span>21:9</span></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-gray-900/40 to-transparent"></div>
+          </div>
+
+          <!-- Content -->
+          <div class="px-24 py-32">
+
+            <!-- Header -->
+            <div class="space-y-12 mb-12">
+              <div class="flex items-center gap-8">
+                <span class="inline-flex items-center px-12 py-4 rounded-full text-xs font-semibold bg-gray-100 text-text-secondary">Networking</span>
+                <span class="inline-flex items-center px-12 py-4 rounded-full text-xs font-semibold" style="background:rgba(255,174,26,0.1);color:#B87A00;">Chronicle</span>
+              </div>
+              <div class="flex items-start justify-between gap-12">
+                <h1 class="font-heading font-black text-[25px] tracking-tight text-text-primary leading-tight">Understanding the Replication Graph</h1>
+                <div class="flex items-center gap-4 shrink-0 pt-4">
+                  <a href="#" class="p-8 text-text-tertiary"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg></a>
+                  <button class="p-8 text-text-tertiary"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v8a2 2 0 002 2h12a2 2 0 002-2v-8M16 6l-4-4-4 4M12 2v13"/></svg></button>
+                </div>
+              </div>
+            </div>
+
+            <!-- PhaseProgressBar mobile -->
+            <div class="py-20">
+              <div class="bg-gray-900 rounded-md px-20 py-16">
+                <div class="flex items-center gap-4 mb-8">
+                  <div class="h-[3px] flex-1 rounded-full bg-accent-500"></div>
+                  <div class="h-[3px] flex-1 rounded-full bg-accent-500"></div>
+                  <div class="h-[3px] flex-1 rounded-full bg-accent-500"></div>
+                  <div class="h-[3px] flex-1 rounded-full bg-accent-500"></div>
+                  <div class="h-[3px] flex-1 rounded-full bg-accent-500"></div>
+                  <div class="h-[3px] flex-1 rounded-full bg-accent-500"></div>
+                  <div class="h-[3px] flex-1 rounded-full bg-accent-500"></div>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-bold text-accent-500">Chronicle</span>
+                  <span class="text-xs text-gray-500 font-mono">7/7</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- SquadMetadata -->
+            <div class="flex flex-wrap items-center gap-16 py-16 border-y border-border mb-24">
+              <div class="flex items-center gap-8">
+                <div class="flex items-center">
+                  <div class="w-[32px] h-[32px] rounded-full bg-gray-200 flex items-center justify-center text-xs font-semibold text-text-secondary border-2 border-surface">NF</div>
+                  <div class="w-[32px] h-[32px] rounded-full bg-gray-200 flex items-center justify-center text-xs font-semibold text-text-secondary -ml-[6px] border-2 border-surface">AK</div>
+                  <div class="w-[32px] h-[32px] rounded-full bg-gray-200 flex items-center justify-center text-xs font-semibold text-text-secondary -ml-[6px] border-2 border-surface">JR</div>
+                </div>
+                <span class="text-sm text-text-secondary">Nick F., Alex K., Jordan R.</span>
+              </div>
+              <div class="flex items-center gap-12 text-sm text-text-tertiary">
+                <span>Jan — Feb 2026</span><span>&middot;</span><span>18 min</span>
+              </div>
+            </div>
+
+            <!-- Article body (abbreviated) -->
+            <article class="space-y-20">
+              <h2 class="font-heading font-black text-[25px] text-text-primary tracking-tight">What is the Replication Graph?</h2>
+              <p class="text-[15px] text-text-secondary leading-relaxed">The Replication Graph manages network relevancy at scale, organizing actors into spatial and logical groups.</p>
+              <p class="text-[15px] text-text-secondary leading-relaxed">This becomes critical with <strong class="font-semibold text-text-primary">thousands of replicated actors</strong>.</p>
+
+              <!-- Mobile code block -->
+              <div class="my-20 rounded-md border border-border overflow-hidden bg-gray-900">
+                <div class="flex items-center justify-between px-16 py-8 bg-gray-800 border-b border-gray-700">
+                  <span class="text-xs font-mono text-gray-500 uppercase">cpp</span>
+                  <button class="text-xs text-gray-400 font-mono">Copy</button>
+                </div>
+                <div class="overflow-x-auto">
+                  <pre class="px-20 py-16 text-xs font-mono leading-relaxed text-gray-100 whitespace-pre"><code>class UReplicationGraphNode
+  : public UObject
+{
+  virtual void
+    GatherActorListsForConnection(
+      const Params&amp;);
+};</code></pre>
+                </div>
+              </div>
+
+              <!-- Mobile video -->
+              <figure class="my-24">
+                <div class="w-full rounded-md overflow-hidden bg-gray-900 border border-border" style="aspect-ratio:16/9;">
+                  <div class="w-full h-full placeholder-img" style="display:flex; flex-direction:column; gap:4px; align-items:center; justify-content:center;">
+                    <svg width="36" height="36" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="24" fill="rgba(255,255,255,0.1)"/><path d="M20 16l12 8-12 8V16z" fill="rgba(255,255,255,0.6)"/></svg>
+                    <span style="font-size:9px">Demo video</span>
+                  </div>
+                </div>
+                <figcaption class="mt-8 text-xs text-text-tertiary text-center">Profiler comparison</figcaption>
+              </figure>
+            </article>
+
+            <!-- Related -->
+            <div class="py-32 border-t border-border mt-32">
+              <h2 class="font-heading font-black text-xl tracking-tight text-text-primary mb-20">Related expeditions</h2>
+              <div class="space-y-16">
+                <a href="#" class="block bg-surface rounded-md border border-border overflow-hidden">
+                  <div class="aspect-[16/9] placeholder-img"><span>Thumbnail</span></div>
+                  <div class="p-16 space-y-8">
+                    <span class="text-xs font-semibold uppercase tracking-wide text-accent-600">Networking</span>
+                    <h3 class="font-heading font-bold text-base text-text-primary leading-snug">NetDriver Deep Dive</h3>
+                  </div>
+                </a>
+                <a href="#" class="block bg-surface rounded-md border border-border overflow-hidden">
+                  <div class="aspect-[16/9] placeholder-img"><span>Thumbnail</span></div>
+                  <div class="p-16 space-y-8">
+                    <span class="text-xs font-semibold uppercase tracking-wide text-accent-600">Gameplay</span>
+                    <h3 class="font-heading font-bold text-base text-text-primary leading-snug">Character Movement Internals</h3>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- JoinCTA -->
+          <section class="w-full bg-gray-900 text-text-inverse py-64">
+            <div class="px-24 text-center">
+              <h2 class="font-heading font-black text-[31px] tracking-tight mb-16">Ready to go deep?</h2>
+              <p class="text-base text-gray-300 leading-relaxed mb-32">Join a community of developers who take the time to truly understand how Unreal Engine works.</p>
+              <button class="inline-flex items-center gap-8 bg-accent-500 text-gray-900 font-semibold text-base px-32 py-12 rounded-sm w-full justify-center">
+                Join Discord <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6.5 3.5L11 8l-4.5 4.5" stroke="currentColor" stroke-width="2" /></svg>
+              </button>
+            </div>
+          </section>
+
+          <!-- Bottom tab -->
+          <nav class="w-full bg-surface border-t border-border">
+            <div class="flex items-center justify-around h-[56px]">
+              <a href="#" class="flex flex-col items-center gap-2 text-text-tertiary">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12l9-9 9 9M5 10v10a1 1 0 001 1h3a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1h3a1 1 0 001-1V10"/></svg>
+                <span class="text-[10px] font-medium">Home</span>
+              </a>
+              <a href="#" class="flex flex-col items-center gap-2 text-text-tertiary">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                <span class="text-[10px] font-medium">Expeditions</span>
+              </a>
+            </div>
+          </nav>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>

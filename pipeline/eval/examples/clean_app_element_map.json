@@ -1,0 +1,270 @@
+{
+  "image_width": 375,
+  "image_height": 812,
+  "elements": [
+    {
+      "type": "nav",
+      "x": 0, "y": 0, "w": 375, "h": 44,
+      "label": "Status bar",
+      "depth": 0, "parent": null
+    },
+    {
+      "type": "text_label",
+      "x": 16, "y": 14, "w": 36, "h": 16,
+      "label": "9:41 time",
+      "depth": 1, "parent": 0
+    },
+    {
+      "type": "text_label",
+      "x": 325, "y": 14, "w": 36, "h": 16,
+      "label": "100% battery",
+      "depth": 1, "parent": 0
+    },
+    {
+      "type": "container",
+      "x": 0, "y": 44, "w": 375, "h": 56,
+      "label": "Navigation header",
+      "depth": 0, "parent": null
+    },
+    {
+      "type": "text_heading",
+      "x": 16, "y": 56, "w": 130, "h": 28,
+      "label": "Discover title",
+      "depth": 1, "parent": 3
+    },
+    {
+      "type": "icon",
+      "x": 323, "y": 56, "w": 36, "h": 32,
+      "label": "Cart icon button",
+      "depth": 1, "parent": 3
+    },
+    {
+      "type": "input",
+      "x": 16, "y": 112, "w": 343, "h": 44,
+      "label": "Search products input",
+      "depth": 0, "parent": null
+    },
+    {
+      "type": "icon",
+      "x": 24, "y": 124, "w": 18, "h": 18,
+      "label": "Search icon",
+      "depth": 1, "parent": 6
+    },
+    {
+      "type": "text_label",
+      "x": 48, "y": 124, "w": 120, "h": 16,
+      "label": "Search products placeholder",
+      "depth": 1, "parent": 6
+    },
+    {
+      "type": "container",
+      "x": 16, "y": 170, "w": 350, "h": 34,
+      "label": "Filter chips row",
+      "depth": 0, "parent": null
+    },
+    {
+      "type": "chip",
+      "x": 16, "y": 172, "w": 44, "h": 32,
+      "label": "All chip (selected)",
+      "depth": 1, "parent": 9
+    },
+    {
+      "type": "chip",
+      "x": 68, "y": 172, "w": 62, "h": 32,
+      "label": "Shoes chip",
+      "depth": 1, "parent": 9
+    },
+    {
+      "type": "chip",
+      "x": 138, "y": 172, "w": 56, "h": 32,
+      "label": "Bags chip",
+      "depth": 1, "parent": 9
+    },
+    {
+      "type": "chip",
+      "x": 202, "y": 172, "w": 78, "h": 32,
+      "label": "Watches chip",
+      "depth": 1, "parent": 9
+    },
+    {
+      "type": "chip",
+      "x": 288, "y": 172, "w": 72, "h": 32,
+      "label": "Jewelry chip",
+      "depth": 1, "parent": 9
+    },
+    {
+      "type": "card",
+      "x": 16, "y": 220, "w": 163, "h": 240,
+      "label": "Air Max 90 product card",
+      "depth": 0, "parent": null
+    },
+    {
+      "type": "image",
+      "x": 24, "y": 228, "w": 147, "h": 132,
+      "label": "Air Max 90 product image",
+      "depth": 1, "parent": 15
+    },
+    {
+      "type": "icon",
+      "x": 139, "y": 236, "w": 28, "h": 28,
+      "label": "Favorite heart icon",
+      "depth": 2, "parent": 16
+    },
+    {
+      "type": "text_body",
+      "x": 28, "y": 368, "w": 80, "h": 18,
+      "label": "Air Max 90 name",
+      "depth": 1, "parent": 15
+    },
+    {
+      "type": "text_heading",
+      "x": 28, "y": 390, "w": 90, "h": 20,
+      "label": "$129.99 price",
+      "depth": 1, "parent": 15
+    },
+    {
+      "type": "button",
+      "x": 28, "y": 418, "w": 139, "h": 30,
+      "label": "Add to Cart button",
+      "depth": 1, "parent": 15
+    },
+    {
+      "type": "card",
+      "x": 196, "y": 220, "w": 163, "h": 240,
+      "label": "Classic Bag product card",
+      "depth": 0, "parent": null
+    },
+    {
+      "type": "image",
+      "x": 204, "y": 228, "w": 147, "h": 132,
+      "label": "Classic Bag product image",
+      "depth": 1, "parent": 21
+    },
+    {
+      "type": "icon",
+      "x": 319, "y": 236, "w": 28, "h": 28,
+      "label": "Favorite heart icon",
+      "depth": 2, "parent": 22
+    },
+    {
+      "type": "text_body",
+      "x": 208, "y": 368, "w": 80, "h": 18,
+      "label": "Classic Bag name",
+      "depth": 1, "parent": 21
+    },
+    {
+      "type": "text_heading",
+      "x": 208, "y": 390, "w": 70, "h": 20,
+      "label": "$89.00 price",
+      "depth": 1, "parent": 21
+    },
+    {
+      "type": "button",
+      "x": 208, "y": 418, "w": 139, "h": 30,
+      "label": "Add to Cart button",
+      "depth": 1, "parent": 21
+    },
+    {
+      "type": "card",
+      "x": 16, "y": 476, "w": 163, "h": 240,
+      "label": "Sport Watch product card",
+      "depth": 0, "parent": null
+    },
+    {
+      "type": "image",
+      "x": 24, "y": 484, "w": 147, "h": 132,
+      "label": "Sport Watch product image",
+      "depth": 1, "parent": 27
+    },
+    {
+      "type": "icon",
+      "x": 139, "y": 492, "w": 28, "h": 28,
+      "label": "Favorite heart icon",
+      "depth": 2, "parent": 28
+    },
+    {
+      "type": "text_body",
+      "x": 28, "y": 624, "w": 90, "h": 18,
+      "label": "Sport Watch name",
+      "depth": 1, "parent": 27
+    },
+    {
+      "type": "text_heading",
+      "x": 28, "y": 646, "w": 90, "h": 20,
+      "label": "$249.99 price",
+      "depth": 1, "parent": 27
+    },
+    {
+      "type": "button",
+      "x": 28, "y": 674, "w": 139, "h": 30,
+      "label": "Add to Cart button",
+      "depth": 1, "parent": 27
+    },
+    {
+      "type": "card",
+      "x": 196, "y": 476, "w": 163, "h": 240,
+      "label": "Gold Ring product card",
+      "depth": 0, "parent": null
+    },
+    {
+      "type": "image",
+      "x": 204, "y": 484, "w": 147, "h": 132,
+      "label": "Gold Ring product image",
+      "depth": 1, "parent": 33
+    },
+    {
+      "type": "icon",
+      "x": 319, "y": 492, "w": 28, "h": 28,
+      "label": "Favorite heart icon",
+      "depth": 2, "parent": 34
+    },
+    {
+      "type": "text_body",
+      "x": 208, "y": 624, "w": 75, "h": 18,
+      "label": "Gold Ring name",
+      "depth": 1, "parent": 33
+    },
+    {
+      "type": "text_heading",
+      "x": 208, "y": 646, "w": 85, "h": 20,
+      "label": "$199.00 price",
+      "depth": 1, "parent": 33
+    },
+    {
+      "type": "button",
+      "x": 208, "y": 674, "w": 139, "h": 30,
+      "label": "Add to Cart button",
+      "depth": 1, "parent": 33
+    },
+    {
+      "type": "nav",
+      "x": 0, "y": 729, "w": 375, "h": 83,
+      "label": "Bottom tab bar",
+      "depth": 0, "parent": null
+    },
+    {
+      "type": "tab",
+      "x": 12, "y": 737, "w": 70, "h": 55,
+      "label": "Home tab (active)",
+      "depth": 1, "parent": 39
+    },
+    {
+      "type": "tab",
+      "x": 105, "y": 737, "w": 70, "h": 55,
+      "label": "Search tab",
+      "depth": 1, "parent": 39
+    },
+    {
+      "type": "tab",
+      "x": 198, "y": 737, "w": 70, "h": 55,
+      "label": "Cart tab",
+      "depth": 1, "parent": 39
+    },
+    {
+      "type": "tab",
+      "x": 290, "y": 737, "w": 70, "h": 55,
+      "label": "Profile tab",
+      "depth": 1, "parent": 39
+    }
+  ]
+}

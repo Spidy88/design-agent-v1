@@ -1,0 +1,54 @@
+{
+  "flow_name": "The Recruit",
+  "description": "A new visitor discovers the site and goes from 'what is this?' to joining the Discord community.",
+  "trigger": "Visitor arrives via search, social media, or shared link on the landing page.",
+  "persona": "The Deep Diver",
+  "steps": [
+    {
+      "step": 1,
+      "screen": "Landing Page \u2014 Top",
+      "user_action": "Arrives on the site",
+      "system_response": "Displays tagline, one-sentence pitch, and visible Join Discord CTA. Expedition status indicator if an expedition is active.",
+      "next_screen": "Landing Page \u2014 Scroll or Join Discord",
+      "notes": "Join CTA serves The Convert simultaneously. If they click Join here, flow ends at step 2 of The Convert flow."
+    },
+    {
+      "step": 2,
+      "screen": "Landing Page \u2014 How It Works",
+      "user_action": "Scrolls to learn more",
+      "system_response": "Visual explanation of the expedition lifecycle with brief phase descriptions.",
+      "next_screen": "Landing Page \u2014 Continue scrolling",
+      "notes": "Must be scannable \u2014 visual timeline or step-by-step graphic, not a wall of text."
+    },
+    {
+      "step": 3,
+      "screen": "Landing Page \u2014 Expedition Showcase Preview",
+      "user_action": "Continues scrolling",
+      "system_response": "Preview cards of published expedition output with thumbnail, title, and topic tag.",
+      "next_screen": "Expedition Page or Landing Page \u2014 Continue scrolling",
+      "notes": "This is the proof of value. Even one entry changes the conversion equation. User may click through to a full expedition page."
+    },
+    {
+      "step": 4,
+      "screen": "Landing Page \u2014 What's Next",
+      "user_action": "Continues scrolling",
+      "system_response": "Upcoming expedition countdown or current status. Topic backlog preview. Side program examples.",
+      "next_screen": "Join Discord or Expedition Page or Topic Backlog",
+      "notes": "Creates urgency and shows the depth of the pipeline."
+    },
+    {
+      "step": 5,
+      "screen": "Any",
+      "user_action": "Clicks Join Discord",
+      "system_response": "Redirects to Discord invite link.",
+      "next_screen": "Discord (external)",
+      "notes": "Can happen at any scroll depth. CTA is persistent in navigation."
+    }
+  ],
+  "success_state": "Visitor clicks Join Discord and lands in the Discord server.",
+  "error_states": [
+    "Visitor bounces from top of page \u2014 pitch didn't resonate or wrong audience. Acceptable loss.",
+    "Visitor reads everything but doesn't join \u2014 may return later. No aggressive capture mechanism.",
+    "Discord invite link is expired or broken \u2014 must be monitored and kept current. Use a permanent invite link."
+  ]
+}

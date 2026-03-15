@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Designing Unreal Expeditions — A Full Design Process with AI</title>
+  <meta name="description" content="From cold start to pixel-ready pages: documenting a complete product design process between a human and an AI design partner." />
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,600,700,900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/blog.css" />
+</head>
+<body>
+
+  <!-- ════════════════════════════════════════ -->
+  <!-- HERO -->
+  <!-- ════════════════════════════════════════ -->
+  <header class="blog-hero">
+    <div class="container">
+      <h1>Designing Unreal Expeditions</h1>
+      <p class="subtitle">A complete product design process — from a one-paragraph idea to pixel-ready pages — conducted entirely as a conversation between a human and an AI design partner.</p>
+      <p class="meta"><span>6 stages</span> · <span>11 sessions</span> · <span>140 messages</span> · <span>19 components</span> · <span>3 pages</span></p>
+    </div>
+  </header>
+
+  <!-- ════════════════════════════════════════ -->
+  <!-- STATS -->
+  <!-- ════════════════════════════════════════ -->
+  <div class="stats-bar">
+    <div class="stat">
+      <div class="stat-value">5</div>
+      <div class="stat-label">Design stages</div>
+    </div>
+    <div class="stat">
+      <div class="stat-value">19</div>
+      <div class="stat-label">Components</div>
+    </div>
+    <div class="stat">
+      <div class="stat-value">3</div>
+      <div class="stat-label">Pages assembled</div>
+    </div>
+    <div class="stat">
+      <div class="stat-value">50</div>
+      <div class="stat-label">User decisions</div>
+    </div>
+    <div class="stat">
+      <div class="stat-value">11</div>
+      <div class="stat-label">Sessions</div>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════ -->
+  <!-- CHAPTER NAV -->
+  <!-- ════════════════════════════════════════ -->
+  <nav class="chapter-nav">
+    <div class="chapter-nav-inner">
+      <a href="#intro" class="active">Intro</a>
+      <a href="#pipeline">Pipeline</a>
+      <a href="#discovery">Discovery</a>
+      <a href="#ia">IA</a>
+      <a href="#style">Style</a>
+      <a href="#components">Components</a>
+      <a href="#assembly">Assembly</a>
+      <a href="#evaluation">Evaluation</a>
+      <a href="#artifacts">Artifacts</a>
+    </div>
+  </nav>
+
+  <!-- ════════════════════════════════════════ -->
+  <!-- INTRO -->
+  <!-- ════════════════════════════════════════ -->
+  <section class="chapter" id="intro">
+    <div class="container">
+      <div class="chapter-header">
+        <div class="chapter-number">Introduction</div>
+        <h2>What is this?</h2>
+      </div>
+
+      <p style="font-size:16px;color:var(--gray-600);margin-bottom:20px;">This is a documentation of a complete product design process for <strong>Unreal Expeditions</strong> — a website for a Discord community that runs collaborative research expeditions into Unreal Engine source code.</p>
+
+      <p style="font-size:16px;color:var(--gray-600);margin-bottom:20px;">The entire process was conducted as a conversation between a human (Nick) and an AI design partner (Claude), using a custom pipeline that enforced structured stages: Discovery, Information Architecture, Style Direction, Component Generation, and Page Assembly.</p>
+
+      <p style="font-size:16px;color:var(--gray-600);margin-bottom:32px;">What makes this worth reading isn't the output — it's the <em>process</em>. The pushback moments, the variant debates, the scope negotiations, and ultimately the meta-realization that good decision-making doesn't automatically produce good output without a self-evaluation loop.</p>
+
+      <h3 style="font-weight:900;font-size:20px;margin-bottom:16px;margin-top:40px;">The Pipeline</h3>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:32px;">
+        <span style="padding:8px 16px;border-radius:8px;font-size:13px;font-weight:700;background:var(--gray-900);color:white;">1. Discovery</span>
+        <span style="color:var(--gray-300);align-self:center;">→</span>
+        <span style="padding:8px 16px;border-radius:8px;font-size:13px;font-weight:700;background:var(--gray-900);color:white;">2. Information Architecture</span>
+        <span style="color:var(--gray-300);align-self:center;">→</span>
+        <span style="padding:8px 16px;border-radius:8px;font-size:13px;font-weight:700;background:var(--gray-900);color:white;">3. Style Direction</span>
+        <span style="color:var(--gray-300);align-self:center;">→</span>
+        <span style="padding:8px 16px;border-radius:8px;font-size:13px;font-weight:700;background:var(--gray-900);color:white;">4. Components</span>
+        <span style="color:var(--gray-300);align-self:center;">→</span>
+        <span style="padding:8px 16px;border-radius:8px;font-size:13px;font-weight:700;background:var(--gray-900);color:white;">5. Assembly</span>
+      </div>
+
+      <h3 style="font-weight:900;font-size:20px;margin-bottom:16px;">The Product</h3>
+      <p style="font-size:16px;color:var(--gray-600);margin-bottom:12px;">Unreal Expeditions is a public-facing website with two jobs:</p>
+      <ul style="font-size:15px;color:var(--gray-600);margin-left:24px;margin-bottom:32px;line-height:2;">
+        <li><strong>Recruit</strong> — convince experienced Unreal Engine developers to join the Discord community</li>
+        <li><strong>Archive</strong> — showcase completed expedition research as lasting, public resources</li>
+      </ul>
+      <p style="font-size:16px;color:var(--gray-600);">Three routes: Landing page (<code>/</code>), Archive (<code>/expeditions</code>), and Expedition detail (<code>/expeditions/:slug</code>).</p>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════ -->
+  <!-- THE PIPELINE -->
+  <!-- ════════════════════════════════════════ -->
+  <section class="chapter" id="pipeline">
+    <div class="container">
+      <div class="chapter-header">
+        <div class="chapter-number">The Machinery</div>
+        <h2>The Design Agent Pipeline</h2>
+        <p class="chapter-subtitle">A Python orchestrator + CLAUDE.md system prompt that enforces structured stages before any pixels get pushed</p>
+      </div>
+
+      <p style="font-size:15px;color:var(--gray-600);margin-bottom:20px;">This conversation didn't happen freeform. It was guided by a pipeline — a set of Python scripts and a system prompt that enforce a specific order of operations. The AI can't jump to components without finishing discovery. It can't assemble pages without approved components.</p>
+
+      <p style="font-size:15px;color:var(--gray-600);margin-bottom:32px;">The pipeline was itself designed in a separate Claude session before this project began. What you're reading is the first real use of it.</p>
+
+      <h3 style="font-weight:700;font-size:16px;margin-bottom:16px;">How it works</h3>
+      <p style="font-size:15px;color:var(--gray-600);margin-bottom:12px;">The <strong>orchestrator</strong> manages stage transitions. Each stage has its own module that:</p>
+      <ul style="font-size:15px;color:var(--gray-600);margin-left:24px;margin-bottom:32px;line-height:2;">
+        <li>Loads context from all previous stages (brief, tokens, registry, etc.)</li>
+        <li>Defines what artifacts must be produced before advancing</li>
+        <li>Saves artifacts in a structured directory layout</li>
+        <li>Updates <code>project.json</code> to track completion</li>
+      </ul>
+
+      <p style="font-size:15px;color:var(--gray-600);margin-bottom:12px;">The <strong>CLAUDE.md</strong> system prompt shapes the AI's behavior — defining it as an opinionated design partner (not an order-taker), specifying conversation phases, and providing JSON schemas for all output artifacts.</p>
+
+      <p style="font-size:15px;color:var(--gray-600);margin-bottom:32px;">The <strong>eval scripts</strong> were built to evaluate visual output quality — detecting layout issues, accessibility problems, and design token violations. These informed the self-evaluation protocol that emerged in Chapter 6.</p>
+
+      <h3 style="font-weight:700;font-size:16px;margin-bottom:16px;">Stage scripts</h3>
+      <div class="artifact-grid">
+        <div class="artifact-card">
+          <h4>orchestrator.py</h4>
+          <p>Master controller — routes between stages, loads context, enforces ordering</p>
+          <a href="pipeline/orchestrator.py" target="_blank">View source →</a>
+        </div>
+        <div class="artifact-card">
+          <h4>scaffold.py</h4>
+          <p>Stage 0 — initializes project directory structure</p>
+          <a href="pipeline/scaffold.py" target="_blank">View source →</a>
+        </div>
+        <div class="artifact-card">
+          <h4>discovery.py</h4>
+          <p>Stage 1 — brief, features, flows. Forces problem understanding before solutions.</p>
+          <a href="pipeline/discovery.py" target="_blank">View source →</a>
+        </div>
+        <div class="artifact-card">
+          <h4>ia.py</h4>
+          <p>Stage 2 — sitemap, wireframes, responsive strategy</p>
+          <a href="pipeline/ia.py" target="_blank">View source →</a>
+        </div>
+        <div class="artifact-card">
+          <h4>style.py</h4>
+          <p>Stage 3 — token candidates, comparison, selection, evolution</p>
+          <a href="pipeline/style.py" target="_blank">View source →</a>
+        </div>
+        <div class="artifact-card">
+          <h4>components.py</h4>
+          <p>Stage 4 — component generation, variants, promotion to shared library</p>
+          <a href="pipeline/components.py" target="_blank">View source →</a>
+        </div>
+        <div class="artifact-card">
+          <h4>assembly.py</h4>
+          <p>Stage 5 — page composition from approved components</p>
+          <a href="pipeline/assembly.py" target="_blank">View source →</a>
+        </div>
+      </div>
+
+      <h3 style="font-weight:700;font-size:16px;margin-bottom:16px;margin-top:32px;">System prompt &amp; evaluation</h3>
+      <div class="artifact-grid">
+        <div class="artifact-card">
+          <h4>CLAUDE.md</h4>
+          <p>The system prompt that defines the AI's role, conversation protocol, and output schemas</p>
+          <a href="pipeline/CLAUDE.md" target="_blank">View source →</a>
+        </div>
+        <div class="artifact-card">
+          <h4>SPEC.md</h4>
+          <p>Full specification for the design agent pipeline</p>
+          <a href="pipeline/SPEC.md" target="_blank">View source →</a>
+        </div>
+        <div class="artifact-card">
+          <h4>Eval scripts</h4>
+          <p>Visual quality evaluation — adversarial testing, layout detection, two-pass review</p>
+          <a href="pipeline/eval/" target="_blank">Browse →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════ -->
+  <!-- CHAPTER 1: DISCOVERY -->
+  <!-- ════════════════════════════════════════ -->
+  <section class="chapter" id="discovery">
+    <div class="container">
+      <div class="chapter-header">
+        <div class="chapter-number">Chapter 1</div>
+        <h2>Discovery</h2>
+        <p class="chapter-subtitle">Cold start to design brief — problem understanding, persona definition, feature prioritization, flow mapping</p>
+      </div>
+
+      <p style="font-size:15px;color:var(--gray-600);margin-bottom:24px;">The conversation started with a product pitch. The AI's job was to interrogate assumptions, force prioritization, and produce a structured brief before any visual work began.</p>
+
+      <h3 style="font-weight:700;font-size:16px;margin-bottom:12px;margin-top:32px;">Key moments:</h3>
+      <ul style="font-size:15px;color:var(--gray-600);margin-left:24px;margin-bottom:32px;line-height:2;">
+        <li>The website is <strong>not</strong> the onboarding tool — Discord handles onboarding. This reframed the entire scope.</li>
+        <li>Mobile and desktop are <strong>equal priority</strong>. No "mobile can be lesser."</li>
+        <li>Join Discord is ungated — one click from any page, no signup wall.</li>
+        <li>Topic backlog is read-only on the website — voting happens in Discord.</li>
+      </ul>
+
+      <div class="expandable">
+        <button class="expandable-toggle" onclick="loadConversation('discovery', 'conv-discovery')">
+          <span class="arrow">▶</span> View the discovery conversation (18 messages)
+        </button>
+        <div class="expandable-content">
+          <div id="conv-discovery" class="conversation"></div>
+        </div>
+      </div>
+
+      <h3 style="font-weight:700;font-size:16px;margin-bottom:12px;margin-top:32px;">Artifacts produced:</h3>
+      <div class="artifact-grid">
+        <div class="artifact-card">
+          <h4>Design Brief</h4>
+          <p>Product definition, personas, success metrics, constraints</p>
+          <a href="artifacts/discovery/brief.json" target="_blank">View brief.json →</a>
+        </div>
+        <div class="artifact-card">
+          <h4>Feature List</h4>
+          <p>MoSCoW-prioritized features with user stories</p>
+          <a href="artifacts/discovery/features.json" target="_blank">View features.json →</a>
+        </div>
+        <div class="artifact-card">
+          <h4>User Flows</h4>
+          <p>Step-by-step paths for 4 key user journeys</p>
+          <a href="artifacts/discovery/flows.json" target="_blank">View flows.json →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════ -->
+  <!-- CHAPTER 2: INFORMATION ARCHITECTURE -->
+  <!-- ════════════════════════════════════════ -->
+  <section class="chapter" id="ia">
+    <div class="container">
+      <div class="chapter-header">
+        <div class="chapter-number">Chapter 2</div>
+        <h2>Information Architecture</h2>
+        <p class="chapter-subtitle">Sitemap, screen extraction, responsive strategy, wireframe generation</p>
+      </div>
+
+      <p style="font-size:15px;color:var(--gray-600);margin-bottom:24px;">With the brief locked, the next stage extracted concrete screens from the approved flows, defined the sitemap, and established responsive strategies for each page.</p>
+
+      <h3 style="font-weight:700;font-size:16px;margin-bottom:12px;margin-top:32px;">Key decisions:</h3>
+      <ul style="font-size:15px;color:var(--gray-600);margin-left:24px;margin-bottom:32px;line-height:2;">
+        <li>3 routes only: <code>/</code>, <code>/expeditions</code>, <code>/expeditions/:slug</code></li>
+        <li>Archive page uses <strong>divergent</strong> responsive strategy (different card layouts per breakpoint)</li>
+        <li>Landing and expedition pages use <strong>reflow</strong> (same content, restructured)</li>
+        <li>Global elements: persistent nav, status sub-header, closing CTA on every page</li>
+      </ul>
+
+      <div class="expandable">
+        <button class="expandable-toggle" onclick="loadConversation('information-architecture', 'conv-ia')">
+          <span class="arrow">▶</span> View the IA conversation (22 messages)
+        </button>
+        <div class="expandable-content">
+          <div id="conv-ia" class="conversation"></div>
+        </div>
+      </div>
+
+      <div class="artifact-grid">
+        <div class="artifact-card">
+          <h4>Sitemap</h4>
+          <p>3 pages with global elements and external destinations</p>
+          <a href="artifacts/architecture/sitemap.json" target="_blank">View sitemap.json →</a>
+        </div>
+        <div class="artifact-card">
+          <h4>Responsive Strategy</h4>
+          <p>Reflow vs. divergent strategy per screen</p>
+          <a href="artifacts/architecture/responsive_strategy.json" target="_blank">View responsive_strategy.json →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════ -->
+  <!-- CHAPTER 3: STYLE DIRECTION -->
+  <!-- ════════════════════════════════════════ -->
+  <section class="chapter" id="style">
+    <div class="container">
+      <div class="chapter-header">
+        <div class="chapter-number">Chapter 3</div>
+        <h2>Style Direction</h2>
+        <p class="chapter-subtitle">Token exploration, 4 candidates, user ranking, and the birth of "Wayfinder Evolved"</p>
+      </div>
+
+      <p style="font-size:15px;color:var(--gray-600);margin-bottom:24px;">Four style directions were generated as complete design token sets. The user ranked them, provided specific feedback, and a fifth hybrid option was created from the best elements.</p>
+
+      <h3 style="font-weight:700;font-size:16px;margin-bottom:12px;margin-top:32px;">The candidates:</h3>
+      <div class="artifact-grid">
+        <div class="artifact-card">
+          <h4>Basecamp</h4>
+          <p>Warm, earthy, exploration-themed</p>
+          <a href="previews/style/basecamp_preview.html" target="_blank">View preview →</a>
+        </div>
+        <div class="artifact-card">
+          <h4>Cartographer</h4>
+          <p>Technical, precise, blueprint-inspired</p>
+          <a href="previews/style/cartographer_preview.html" target="_blank">View preview →</a>
+        </div>
+        <div class="artifact-card">
+          <h4>Signal</h4>
+          <p>High-contrast, bold, signal-to-noise</p>
+          <a href="previews/style/signal_preview.html" target="_blank">View preview →</a>
+        </div>
+        <div class="artifact-card">
+          <h4>Wayfinder</h4>
+          <p>Near-black + amber accent, expedition-themed</p>
+          <a href="previews/style/wayfinder_preview.html" target="_blank">View preview →</a>
+        </div>
+      </div>
+
+      <p style="font-size:15px;color:var(--gray-600);margin:24px 0;">The user preferred Wayfinder's palette but wanted refinements. This produced <strong>Wayfinder Evolved</strong> — the final token set that powers everything from here forward.</p>
+
+      <div class="preview-container">
+        <div class="preview-label">
+          <span>Wayfinder Evolved — Final token set preview</span>
+          <a href="previews/style/wayfinder_evolved_preview.html" target="_blank">Open full →</a>
+        </div>
+        <iframe src="previews/style/wayfinder_evolved_preview.html" style="height:600px;" loading="lazy"></iframe>
+      </div>
+
+      <div class="expandable">
+        <button class="expandable-toggle" onclick="loadConversation('style-direction', 'conv-style')">
+          <span class="arrow">▶</span> View the style conversation (21 messages)
+        </button>
+        <div class="expandable-content">
+          <div id="conv-style" class="conversation"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════ -->
+  <!-- CHAPTER 4: COMPONENTS -->
+  <!-- ════════════════════════════════════════ -->
+  <section class="chapter" id="components">
+    <div class="container">
+      <div class="chapter-header">
+        <div class="chapter-number">Chapter 4</div>
+        <h2>Component Iteration</h2>
+        <p class="chapter-subtitle">19 components, multiple variant rounds, side-by-side comparisons at both breakpoints</p>
+      </div>
+
+      <p style="font-size:15px;color:var(--gray-600);margin-bottom:24px;">Each key component went through variant generation → side-by-side preview → user selection → refinement. The previews were standalone HTML files showing components at both 1280px (desktop) and 375px (mobile).</p>
+
+      <h3 style="font-weight:700;font-size:16px;margin-bottom:12px;margin-top:32px;">Notable debates:</h3>
+      <ul style="font-size:15px;color:var(--gray-600);margin-left:24px;margin-bottom:32px;line-height:2;">
+        <li><strong>NavBar mobile</strong> — hamburger menu vs. bottom tab bar. User chose bottom tabs for simplicity with only 2 pages, raised concern about sticky CTA conflict. Solved with auto-hide on scroll.</li>
+        <li><strong>Hero Section</strong> — 6 variants across 2 rounds. User kept both Variant A (clean text) and Variant E (layered graphic), deferring final choice to page assembly.</li>
+        <li><strong>How It Works</strong> — initial timeline variants were "too quick reference." Full explainer variants X and Y were generated. User chose X for illustration potential.</li>
+        <li><strong>Filter Bar</strong> — user identified need for search during archive component review. Added to the spec mid-stream.</li>
+      </ul>
+
+      <h3 style="font-weight:700;font-size:16px;margin-bottom:12px;margin-top:32px;">Component variant previews:</h3>
+      <div class="artifact-grid">
+        <div class="artifact-card">
+          <h4>Hero Section (Round 1)</h4>
+          <p>Variants A, B, C — centered, split, compact</p>
+          <a href="previews/components/hero_section_preview.html" target="_blank">View preview →</a>
+        </div>
+        <div class="artifact-card">
+          <h4>Hero Section (Round 2)</h4>
+          <p>Variants A, D, E, F — more visual energy</p>
+          <a href="previews/components/hero_section_v2_preview.html" target="_blank">View preview →</a>
+        </div>
+        <div class="artifact-card">
+          <h4>How It Works (Round 1)</h4>
+          <p>Timeline, cards, compact</p>
+          <a href="previews/components/how_it_works_preview.html" target="_blank">View preview →</a>
+        </div>
+        <div class="artifact-card">
+          <h4>How It Works (Round 2)</h4>
+          <p>Full explainer variants X and Y</p>
+          <a href="previews/components/how_it_works_v2_preview.html" target="_blank">View preview →</a>
+        </div>
+        <div class="artifact-card">
+          <h4>Mobile NavBar Variants</h4>
+          <p>4 alternatives to hamburger menu</p>
+          <a href="previews/components/navbar_mobile_variants_preview.html" target="_blank">View preview →</a>
+        </div>
+        <div class="artifact-card">
+          <h4>Expedition Cards</h4>
+          <p>Standard, minimal, featured</p>
+          <a href="previews/components/expedition_card_preview.html" target="_blank">View preview →</a>
+        </div>
+        <div class="artifact-card">
+          <h4>Phase Progress Bar</h4>
+          <p>Dots, numbered, contained dark bar</p>
+          <a href="previews/components/phase_progress_bar_preview.html" target="_blank">View preview →</a>
+        </div>
+        <div class="artifact-card">
+          <h4>Shared Components</h4>
+          <p>NavBar, StatusElement, JoinCTA, badges</p>
+          <a href="previews/components/shared_components_preview.html" target="_blank">View preview →</a>
+        </div>
+      </div>
+
+      <div class="expandable">
+        <button class="expandable-toggle" onclick="loadConversation('component-generation', 'conv-components')">
+          <span class="arrow">▶</span> View the component conversation (57 messages)
+        </button>
+        <div class="expandable-content">
+          <div id="conv-components" class="conversation"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════ -->
+  <!-- CHAPTER 5: PAGE ASSEMBLY -->
+  <!-- ════════════════════════════════════════ -->
+  <section class="chapter" id="assembly">
+    <div class="container">
+      <div class="chapter-header">
+        <div class="chapter-number">Chapter 5</div>
+        <h2>Page Assembly</h2>
+        <p class="chapter-subtitle">Composing 19 components into 3 complete pages at desktop and mobile breakpoints</p>
+      </div>
+
+      <p style="font-size:15px;color:var(--gray-600);margin-bottom:32px;">All three pages were assembled simultaneously, each rendered as a side-by-side desktop/mobile preview. Real sample content (Replication Graph expedition data) was used throughout.</p>
+
+      <h3 style="font-weight:700;font-size:16px;margin-bottom:16px;">Landing Page</h3>
+      <div class="preview-container">
+        <div class="preview-label">
+          <span>Landing Page — Desktop (1280px) + Mobile (375px)</span>
+          <a href="previews/pages/LandingPage.html" target="_blank">Open full →</a>
+        </div>
+        <iframe src="previews/pages/LandingPage.html" style="height:700px;" loading="lazy"></iframe>
+      </div>
+
+      <h3 style="font-weight:700;font-size:16px;margin-bottom:16px;margin-top:40px;">Expedition Page</h3>
+      <div class="preview-container">
+        <div class="preview-label">
+          <span>Expedition Page — Full article with code blocks, video, related</span>
+          <a href="previews/pages/ExpeditionPage.html" target="_blank">Open full →</a>
+        </div>
+        <iframe src="previews/pages/ExpeditionPage.html" style="height:700px;" loading="lazy"></iframe>
+      </div>
+
+      <h3 style="font-weight:700;font-size:16px;margin-bottom:16px;margin-top:40px;">Archive Page</h3>
+      <div class="preview-container">
+        <div class="preview-label">
+          <span>Archive Page — Divergent layout: horizontal cards (desktop), vertical cards (mobile)</span>
+          <a href="previews/pages/ArchivePage.html" target="_blank">Open full →</a>
+        </div>
+        <iframe src="previews/pages/ArchivePage.html" style="height:700px;" loading="lazy"></iframe>
+      </div>
+
+      <div class="expandable">
+        <button class="expandable-toggle" onclick="loadConversation('page-assembly', 'conv-assembly')">
+          <span class="arrow">▶</span> View the assembly conversation (9 messages)
+        </button>
+        <div class="expandable-content">
+          <div id="conv-assembly" class="conversation"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════ -->
+  <!-- CHAPTER 6: SELF-EVALUATION -->
+  <!-- ════════════════════════════════════════ -->
+  <section class="chapter" id="evaluation">
+    <div class="container">
+      <div class="chapter-header">
+        <div class="chapter-number">Chapter 6</div>
+        <h2>The Self-Evaluation Gap</h2>
+        <p class="chapter-subtitle">The meta-lesson: good decision processes don't automatically produce good output</p>
+      </div>
+
+      <p style="font-size:15px;color:var(--gray-600);margin-bottom:24px;">When the user reviewed the assembled pages, they found: missing filter chips, an overflowing progress bar, inadequate code block padding on mobile, and spacing inconsistencies. All issues that should have been caught before presenting.</p>
+
+      <blockquote style="border-left:3px solid var(--accent-500);padding:16px 20px;margin:32px 0;background:var(--gray-100);border-radius:0 8px 8px 0;">
+        <p style="font-size:15px;color:var(--gray-700);font-style:italic;margin:0;">"To be honest, I feel like all this work we did to make sure the screens are evaluated by Claude with special design tools and principles applied didn't even happen? The process of IA, style decisions, components and variants, they all went really well and did a good job of focusing what we were building. But we're still severely lacking in the ability to self evaluate these generations."</p>
+        <p style="font-size:13px;color:var(--gray-500);margin-top:8px;font-style:normal;">— Nick, after reviewing page assemblies</p>
+      </blockquote>
+
+      <h3 style="font-weight:700;font-size:16px;margin-bottom:16px;margin-top:40px;">The evaluation protocol that emerged</h3>
+      <p style="font-size:15px;color:var(--gray-600);margin-bottom:24px;">After this feedback, a structured self-audit loop was established: generate → audit against checklist → fix critical issues (max 3 passes) → present with evaluation notes.</p>
+
+      <table class="eval-table">
+        <thead>
+          <tr>
+            <th>Check</th>
+            <th>Result</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Completeness</strong></td>
+            <td><span class="badge-pass">PASS</span></td>
+            <td>All 19 registry components present on correct pages</td>
+          </tr>
+          <tr>
+            <td><strong>Overflow</strong></td>
+            <td><span class="badge-pass">PASS</span></td>
+            <td>All layouts fit containers (after fixing progress bar)</td>
+          </tr>
+          <tr>
+            <td><strong>Spacing</strong></td>
+            <td><span class="badge-pass">PASS</span></td>
+            <td>Consistent rhythm using token scale</td>
+          </tr>
+          <tr>
+            <td><strong>Mobile</strong></td>
+            <td><span class="badge-concern">CONCERN</span></td>
+            <td>3 touch target groups below 44px minimum</td>
+          </tr>
+          <tr>
+            <td><strong>IA cross-reference</strong></td>
+            <td><span class="badge-pass">PASS</span></td>
+            <td>Routes, strategy, global elements all match spec</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3 style="font-weight:700;font-size:16px;margin-bottom:12px;margin-top:40px;">The takeaway</h3>
+      <p style="font-size:15px;color:var(--gray-600);margin-bottom:16px;">The upstream stages (discovery, IA, style, component variants) did their job — scoping, prioritizing, constraining. But the generation step had no quality gate. Output was produced and handed directly to the user as the only reviewer.</p>
+      <p style="font-size:15px;color:var(--gray-600);">The fix wasn't complicated: add a self-audit step between generation and presentation. The hard part was recognizing that the problem existed — it took a user calling it out for the gap to become visible.</p>
+
+      <div class="expandable">
+        <button class="expandable-toggle" onclick="loadConversation('self-evaluation', 'conv-eval')">
+          <span class="arrow">▶</span> View the evaluation conversation (13 messages)
+        </button>
+        <div class="expandable-content">
+          <div id="conv-eval" class="conversation"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════ -->
+  <!-- ARTIFACTS APPENDIX -->
+  <!-- ════════════════════════════════════════ -->
+  <section class="chapter" id="artifacts">
+    <div class="container">
+      <div class="chapter-header">
+        <div class="chapter-number">Appendix</div>
+        <h2>All Artifacts</h2>
+        <p class="chapter-subtitle">Every file produced during the design process</p>
+      </div>
+
+      <h3 style="font-weight:700;font-size:16px;margin-bottom:16px;">Discovery</h3>
+      <div class="artifact-grid">
+        <div class="artifact-card">
+          <h4>brief.json</h4>
+          <p>Product definition, personas, constraints</p>
+          <a href="artifacts/discovery/brief.json" target="_blank">View →</a>
+        </div>
+        <div class="artifact-card">
+          <h4>features.json</h4>
+          <p>Prioritized feature list with user stories</p>
+          <a href="artifacts/discovery/features.json" target="_blank">View →</a>
+        </div>
+        <div class="artifact-card">
+          <h4>flows.json</h4>
+          <p>Critical user flows</p>
+          <a href="artifacts/discovery/flows.json" target="_blank">View →</a>
+        </div>
+      </div>
+
+      <h3 style="font-weight:700;font-size:16px;margin-bottom:16px;margin-top:32px;">Architecture</h3>
+      <div class="artifact-grid">
+        <div class="artifact-card">
+          <h4>sitemap.json</h4>
+          <p>3 routes + global elements</p>
+          <a href="artifacts/architecture/sitemap.json" target="_blank">View →</a>
+        </div>
+        <div class="artifact-card">
+          <h4>responsive_strategy.json</h4>
+          <p>Reflow vs divergent per screen</p>
+          <a href="artifacts/architecture/responsive_strategy.json" target="_blank">View →</a>
+        </div>
+      </div>
+
+      <h3 style="font-weight:700;font-size:16px;margin-bottom:16px;margin-top:32px;">Style</h3>
+      <div class="artifact-grid">
+        <div class="artifact-card">
+          <h4>selected.json</h4>
+          <p>Wayfinder Evolved — complete token set</p>
+          <a href="artifacts/style/selected.json" target="_blank">View →</a>
+        </div>
+        <div class="artifact-card">
+          <h4>tailwind.config.js</h4>
+          <p>Generated Tailwind configuration</p>
+          <a href="artifacts/style/tailwind.config.js" target="_blank">View →</a>
+        </div>
+      </div>
+
+      <h3 style="font-weight:700;font-size:16px;margin-bottom:16px;margin-top:32px;">Components</h3>
+      <div class="artifact-grid">
+        <div class="artifact-card">
+          <h4>registry.json</h4>
+          <p>19 approved components with metadata</p>
+          <a href="artifacts/components/registry.json" target="_blank">View →</a>
+        </div>
+        <div class="artifact-card">
+          <h4>JSX Source Files</h4>
+          <p>23 files — components + page assemblies</p>
+          <a href="artifacts/components/jsx/" target="_blank">Browse →</a>
+        </div>
+      </div>
+
+      <h3 style="font-weight:700;font-size:16px;margin-bottom:16px;margin-top:32px;">Full Conversation</h3>
+      <div class="artifact-grid">
+        <div class="artifact-card">
+          <h4>parsed.json</h4>
+          <p>140 messages, 6 chapters, structured timeline</p>
+          <a href="transcript/parsed.json" target="_blank">View →</a>
+        </div>
+        <div class="artifact-card">
+          <h4>parser.py</h4>
+          <p>Script that produced parsed.json from the local transcript</p>
+          <a href="transcript/parser.py" target="_blank">View →</a>
+        </div>
+      </div>
+
+      <h3 style="font-weight:700;font-size:16px;margin-bottom:16px;margin-top:32px;">Pipeline Source</h3>
+      <div class="artifact-grid">
+        <div class="artifact-card">
+          <h4>7 stage scripts + orchestrator</h4>
+          <p>The Python pipeline that enforced the design process</p>
+          <a href="pipeline/" target="_blank">Browse →</a>
+        </div>
+        <div class="artifact-card">
+          <h4>CLAUDE.md + SPEC.md</h4>
+          <p>System prompt and full pipeline specification</p>
+          <a href="pipeline/CLAUDE.md" target="_blank">View CLAUDE.md →</a>
+        </div>
+        <div class="artifact-card">
+          <h4>Eval scripts</h4>
+          <p>Visual quality evaluation tools</p>
+          <a href="pipeline/eval/" target="_blank">Browse →</a>
+        </div>
+      </div>
+
+      <h3 style="font-weight:700;font-size:16px;margin-bottom:16px;margin-top:32px;">Project Changelog</h3>
+      <div class="artifact-grid">
+        <div class="artifact-card">
+          <h4>9 changelog entries</h4>
+          <p>From project creation through page assembly</p>
+          <a href="artifacts/changelog/" target="_blank">Browse →</a>
+        </div>
+        <div class="artifact-card">
+          <h4>project.json</h4>
+          <p>Stage completion metadata</p>
+          <a href="artifacts/project.json" target="_blank">View →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════ -->
+  <!-- FOOTER -->
+  <!-- ════════════════════════════════════════ -->
+  <footer class="blog-footer">
+    <p>Designed collaboratively by Nick Ferraro and <a href="https://claude.ai">Claude</a> · March 2026</p>
+    <p style="margin-top:8px;font-size:12px;color:var(--gray-600);">This publication was itself generated as part of the conversation.</p>
+  </footer>
+
+  <script src="assets/js/timeline.js"></script>
+</body>
+</html>

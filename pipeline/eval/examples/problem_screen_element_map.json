@@ -1,0 +1,174 @@
+{
+  "image_width": 375,
+  "image_height": 812,
+  "elements": [
+    {
+      "type": "nav",
+      "x": 0, "y": 0, "w": 375, "h": 92,
+      "label": "Header area",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "text_heading",
+      "x": 16, "y": 48, "w": 140, "h": 32,
+      "label": "Settings title",
+      "depth": 1,
+      "parent": 0
+    },
+    {
+      "type": "text_heading",
+      "x": 5, "y": 110, "w": 100, "h": 22,
+      "label": "Account section header",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "container",
+      "x": 0, "y": 134, "w": 375, "h": 100,
+      "label": "Account list group",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "text_body",
+      "x": 16, "y": 140, "w": 100, "h": 20,
+      "label": "Profile Photo label",
+      "depth": 1,
+      "parent": 3
+    },
+    {
+      "type": "icon",
+      "x": 352, "y": 142, "w": 10, "h": 18,
+      "label": "Chevron right",
+      "depth": 1,
+      "parent": 3
+    },
+    {
+      "type": "divider",
+      "x": 16, "y": 164, "w": 359, "h": 1,
+      "label": "List divider",
+      "depth": 1,
+      "parent": 3
+    },
+    {
+      "type": "text_body",
+      "x": 23, "y": 172, "w": 80, "h": 20,
+      "label": "Username label (MISALIGNED +7px)",
+      "depth": 1,
+      "parent": 3
+    },
+    {
+      "type": "icon",
+      "x": 352, "y": 174, "w": 10, "h": 18,
+      "label": "Chevron right",
+      "depth": 1,
+      "parent": 3
+    },
+    {
+      "type": "divider",
+      "x": 16, "y": 196, "w": 359, "h": 1,
+      "label": "List divider",
+      "depth": 1,
+      "parent": 3
+    },
+    {
+      "type": "text_body",
+      "x": 16, "y": 202, "w": 110, "h": 20,
+      "label": "Email Address label",
+      "depth": 1,
+      "parent": 3
+    },
+    {
+      "type": "icon",
+      "x": 352, "y": 204, "w": 10, "h": 18,
+      "label": "Chevron right",
+      "depth": 1,
+      "parent": 3
+    },
+    {
+      "type": "container",
+      "x": 0, "y": 238, "w": 375, "h": 32,
+      "label": "Push Notifications row",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "text_body",
+      "x": 16, "y": 243, "w": 145, "h": 18,
+      "label": "Push Notifications text (LOW CONTRAST)",
+      "depth": 1,
+      "parent": 12
+    },
+    {
+      "type": "toggle",
+      "x": 319, "y": 244, "w": 44, "h": 24,
+      "label": "Notification toggle",
+      "depth": 1,
+      "parent": 12
+    },
+    {
+      "type": "text_heading",
+      "x": 16, "y": 282, "w": 70, "h": 24,
+      "label": "Privacy section header",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "container",
+      "x": 0, "y": 306, "w": 375, "h": 40,
+      "label": "Data Sharing section",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "text_label",
+      "x": 16, "y": 308, "w": 88, "h": 15,
+      "label": "Data Sharing label (SMALL - hierarchy issue)",
+      "depth": 1,
+      "parent": 16
+    },
+    {
+      "type": "text_body",
+      "x": 16, "y": 326, "w": 275, "h": 20,
+      "label": "Control how your data is used (LARGE BOLD - hierarchy issue)",
+      "depth": 1,
+      "parent": 16
+    },
+    {
+      "type": "text_heading",
+      "x": 16, "y": 352, "w": 60, "h": 24,
+      "label": "About section header",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "button",
+      "x": 16, "y": 398, "w": 343, "h": 44,
+      "label": "Save button (border-radius ~8px)",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "button",
+      "x": 16, "y": 454, "w": 343, "h": 44,
+      "label": "Cancel button (border-radius ~24px - INCONSISTENT)",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "button",
+      "x": 140, "y": 516, "w": 95, "h": 38,
+      "label": "Upgrade button (ORPHAN - no context)",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "nav",
+      "x": 0, "y": 729, "w": 375, "h": 83,
+      "label": "Bottom tab bar",
+      "depth": 0,
+      "parent": null
+    }
+  ]
+}

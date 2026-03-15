@@ -1,0 +1,169 @@
+{
+  "screen_name": "landing_page",
+  "viewport": "mobile",
+  "image_width": 375,
+  "image_height": 2600,
+  "variant_note": "Structure locked. Visual variant deferred to Stage 3.",
+  "elements": [
+    {
+      "type": "nav",
+      "x": 0,
+      "y": 0,
+      "w": 375,
+      "h": 56,
+      "label": "Top nav: logo left, Join Discord button right, hamburger for other links",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "container",
+      "x": 0,
+      "y": 56,
+      "w": 375,
+      "h": 120,
+      "label": "Status element: expedition phase + countdown. Full visual weight on load, collapses to slim sub-header on scroll.",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "container",
+      "x": 0,
+      "y": 176,
+      "w": 375,
+      "h": 400,
+      "label": "Section 1: Opening pitch",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "text_heading",
+      "x": 24,
+      "y": 220,
+      "w": 327,
+      "h": 72,
+      "label": "Primary headline",
+      "depth": 1,
+      "parent": 2
+    },
+    {
+      "type": "text_body",
+      "x": 24,
+      "y": 308,
+      "w": 327,
+      "h": 64,
+      "label": "Supporting text",
+      "depth": 1,
+      "parent": 2
+    },
+    {
+      "type": "button",
+      "x": 24,
+      "y": 396,
+      "w": 327,
+      "h": 48,
+      "label": "Join Discord CTA (full width on mobile)",
+      "depth": 1,
+      "parent": 2
+    },
+    {
+      "type": "container",
+      "x": 0,
+      "y": 576,
+      "w": 375,
+      "h": 700,
+      "label": "Section 2: How It Works \u2014 vertical stepper or stacked phase cards",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "text_heading",
+      "x": 24,
+      "y": 600,
+      "w": 327,
+      "h": 40,
+      "label": "Section heading: How Expeditions Work",
+      "depth": 1,
+      "parent": 6
+    },
+    {
+      "type": "container",
+      "x": 24,
+      "y": 660,
+      "w": 327,
+      "h": 580,
+      "label": "Lifecycle visual: vertical stepper, each phase with icon + name + 1-line description",
+      "depth": 1,
+      "parent": 6
+    },
+    {
+      "type": "container",
+      "x": 0,
+      "y": 1276,
+      "w": 375,
+      "h": 700,
+      "label": "Section 3: Expedition Showcase \u2014 stacked cards or single featured expedition. Treatment deferred to Stage 3.",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "text_heading",
+      "x": 24,
+      "y": 1300,
+      "w": 327,
+      "h": 40,
+      "label": "Section heading: What We have Built",
+      "depth": 1,
+      "parent": 9
+    },
+    {
+      "type": "container",
+      "x": 24,
+      "y": 1360,
+      "w": 327,
+      "h": 580,
+      "label": "Expedition showcase content: stacked cards or featured narrative",
+      "depth": 1,
+      "parent": 9
+    },
+    {
+      "type": "container",
+      "x": 0,
+      "y": 1976,
+      "w": 375,
+      "h": 400,
+      "label": "Section 4: Closing CTA",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "text_heading",
+      "x": 24,
+      "y": 2060,
+      "w": 327,
+      "h": 56,
+      "label": "Closing headline: contextual pitch",
+      "depth": 1,
+      "parent": 12
+    },
+    {
+      "type": "text_body",
+      "x": 24,
+      "y": 2132,
+      "w": 327,
+      "h": 48,
+      "label": "Supporting text",
+      "depth": 1,
+      "parent": 12
+    },
+    {
+      "type": "button",
+      "x": 24,
+      "y": 2200,
+      "w": 327,
+      "h": 48,
+      "label": "Join Discord CTA (full width)",
+      "depth": 1,
+      "parent": 12
+    }
+  ]
+}

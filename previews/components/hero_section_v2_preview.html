@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HeroSection v2 — Variants Preview</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,600,700,900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'gray': { '50': '#F8F8FA', '100': '#F0F0F4', '200': '#E0E0E6', '300': '#CCCCD4', '400': '#9898A4', '500': '#6E6E7C', '600': '#4E4E5A', '700': '#36363E', '800': '#222228', '900': '#141418' },
+            'accent': { '300': '#FFD27A', '400': '#FFC44D', '500': '#FFAE1A', '600': '#E69800', '700': '#B87A00' },
+            'background': '#F8F8FA', 'surface': '#FFFFFF', 'primary': '#141418', 'primary-hover': '#222228',
+            'text-primary': '#141418', 'text-secondary': '#6E6E7C', 'text-tertiary': '#9898A4', 'text-inverse': '#FFFFFF',
+            'border': '#E0E0E6',
+          },
+          fontFamily: { heading: ['Satoshi', 'sans-serif'], body: ['Satoshi', 'sans-serif'], mono: ['Source Code Pro', 'monospace'] },
+          spacing: { '0':'0px','2':'2px','4':'4px','8':'8px','12':'12px','16':'16px','20':'20px','24':'24px','32':'32px','40':'40px','48':'48px','64':'64px','80':'80px','96':'96px','128':'128px' },
+          borderRadius: { 'none':'0px','xs':'4px','sm':'8px','md':'12px','lg':'16px','xl':'20px','full':'9999px' },
+          boxShadow: { 'xs':'0 1px 2px rgba(20,20,24,0.04)','sm':'0 2px 8px rgba(20,20,24,0.06)','md':'0 4px 16px rgba(20,20,24,0.08)','lg':'0 12px 40px rgba(20,20,24,0.1)' },
+        },
+      },
+    }
+  </script>
+  <style>
+    body { font-family: 'Satoshi', sans-serif; background: #E0E0E6; }
+    .preview-frame { background: #F8F8FA; overflow: hidden; }
+    .variant-label { font-family: 'Source Code Pro', monospace; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #6E6E7C; padding: 12px 20px; background: #F0F0F4; border-bottom: 1px solid #E0E0E6; }
+    .viewport-label { font-family: 'Source Code Pro', monospace; font-size: 10px; color: #9898A4; text-align: center; padding: 6px; }
+    .placeholder-img { background: linear-gradient(135deg, #222228 0%, #36363E 50%, #222228 100%); }
+  </style>
+</head>
+<body class="p-32">
+  <div class="max-w-[1400px] mx-auto">
+    <h1 class="font-heading font-black text-3xl text-text-primary mb-4">HeroSection v2</h1>
+    <p class="text-sm text-text-secondary mb-8">Exploring variants with more visual energy. Variant A (centered text) is the baseline. Variant B (left-aligned accent bar) is dropped.</p>
+    <p class="text-xs text-text-tertiary mb-32">Note: "Graphic Zone" placeholders represent where illustration/generated imagery would go. The component needs to work without imagery at launch but be designed to accommodate it.</p>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- VARIANT A: Centered Text (baseline, locked) -->
+    <!-- ════════════════════════════════════════ -->
+    <div class="mb-48">
+      <div class="variant-label">Variant A — Centered Text (baseline)</div>
+      <p class="text-xs text-text-tertiary px-20 py-8 bg-surface border-b border-border">The original. Bold type centered. Works without imagery. The simplest correct answer. Included for comparison.</p>
+      <div class="flex gap-24 p-24 bg-gray-200 rounded-b-md">
+        <div class="flex-1">
+          <div class="viewport-label">Desktop — 1280px</div>
+          <div class="preview-frame rounded-sm border border-border" style="max-width:1280px;">
+            <section class="w-full bg-background py-96">
+              <div class="max-w-[800px] mx-auto px-48 text-center">
+                <h1 class="font-heading font-black text-[49px] leading-tight tracking-tighter text-text-primary mb-20">Go deeper than the docs.</h1>
+                <p class="text-xl text-text-secondary leading-relaxed mb-40 max-w-[600px] mx-auto">Collaborative research expeditions into Unreal Engine internals. Small squads. Real code. Lasting resources.</p>
+                <button class="inline-flex items-center gap-8 bg-primary text-text-inverse font-semibold text-base px-32 py-12 rounded-sm">
+                  Join Discord <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6.5 3.5L11 8l-4.5 4.5" stroke="currentColor" stroke-width="2" /></svg>
+                </button>
+              </div>
+            </section>
+          </div>
+        </div>
+        <div class="shrink-0">
+          <div class="viewport-label">Mobile — 375px</div>
+          <div class="preview-frame rounded-sm border border-border" style="width:375px;">
+            <section class="w-full bg-background py-64">
+              <div class="px-24 text-center">
+                <h1 class="font-heading font-black text-[31px] leading-tight tracking-tighter text-text-primary mb-20">Go deeper than the docs.</h1>
+                <p class="text-lg text-text-secondary leading-relaxed mb-40">Collaborative research expeditions into Unreal Engine internals. Small squads. Real code. Lasting resources.</p>
+                <button class="inline-flex items-center gap-8 bg-primary text-text-inverse font-semibold text-base px-32 py-12 rounded-sm">
+                  Join Discord <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6.5 3.5L11 8l-4.5 4.5" stroke="currentColor" stroke-width="2" /></svg>
+                </button>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- VARIANT D: Full-bleed dark hero with oversized type -->
+    <!-- ════════════════════════════════════════ -->
+    <div class="mb-48">
+      <div class="variant-label">Variant D — Dark Full-Bleed with Oversized Type</div>
+      <p class="text-xs text-text-tertiary px-20 py-8 bg-surface border-b border-border">Inverts the canvas. Massive headline on near-black, creating a single bold visual statement. The dark hero block flows directly from the StatusElement (also dark), creating one continuous dramatic opening. Accent underline gives the headline a focal anchor. Subtext and CTA sit below with breathing room. The scale of the type IS the wow factor — no imagery needed, but a subtle background texture or grain could add depth later.</p>
+      <div class="flex gap-24 p-24 bg-gray-200 rounded-b-md">
+        <div class="flex-1">
+          <div class="viewport-label">Desktop — 1280px</div>
+          <div class="preview-frame rounded-sm border border-border" style="max-width:1280px;">
+            <!-- Status element (context) -->
+            <div class="w-full bg-gray-900 text-text-inverse">
+              <div class="max-w-[1280px] mx-auto px-48 flex items-center justify-between h-[40px]">
+                <div class="flex items-center gap-12 text-xs font-medium">
+                  <span class="text-accent-500 font-semibold uppercase tracking-wide">Expedition</span>
+                  <span class="text-gray-400">·</span>
+                  <span class="text-gray-300">Replication Graph</span>
+                </div>
+                <span class="text-xs text-gray-400">4 days remaining</span>
+              </div>
+            </div>
+            <!-- Hero -->
+            <section class="w-full bg-gray-900 text-text-inverse pt-80 pb-96">
+              <div class="max-w-[1280px] mx-auto px-48">
+                <h1 class="font-heading font-black text-[72px] leading-[0.95] tracking-tighter text-text-inverse mb-8 max-w-[900px]">
+                  Go deeper than<br>the docs.
+                </h1>
+                <div class="w-[80px] h-[4px] bg-accent-500 mb-32"></div>
+                <p class="text-xl text-gray-400 leading-relaxed mb-48 max-w-[540px]">Collaborative research expeditions into Unreal Engine internals. Small squads. Real code. Lasting resources.</p>
+                <button class="inline-flex items-center gap-8 bg-accent-500 text-gray-900 font-semibold text-base px-32 py-12 rounded-sm hover:bg-accent-300 transition-colors">
+                  Join Discord <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6.5 3.5L11 8l-4.5 4.5" stroke="currentColor" stroke-width="2" /></svg>
+                </button>
+              </div>
+            </section>
+          </div>
+        </div>
+        <div class="shrink-0">
+          <div class="viewport-label">Mobile — 375px</div>
+          <div class="preview-frame rounded-sm border border-border" style="width:375px;">
+            <section class="w-full bg-gray-900 text-text-inverse pt-48 pb-64">
+              <div class="px-24">
+                <h1 class="font-heading font-black text-[39px] leading-[0.95] tracking-tighter text-text-inverse mb-8">
+                  Go deeper than the docs.
+                </h1>
+                <div class="w-[48px] h-[4px] bg-accent-500 mb-24"></div>
+                <p class="text-lg text-gray-400 leading-relaxed mb-40">Collaborative research expeditions into Unreal Engine internals. Small squads. Real code. Lasting resources.</p>
+                <button class="inline-flex items-center gap-8 bg-accent-500 text-gray-900 font-semibold text-base px-32 py-12 rounded-sm w-full justify-center">
+                  Join Discord <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6.5 3.5L11 8l-4.5 4.5" stroke="currentColor" stroke-width="2" /></svg>
+                </button>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- VARIANT E: Layered — text over graphic zone -->
+    <!-- ════════════════════════════════════════ -->
+    <div class="mb-48">
+      <div class="variant-label">Variant E — Layered Text Over Graphic Zone</div>
+      <p class="text-xs text-text-tertiary px-20 py-8 bg-surface border-b border-border">Full-width graphic zone with headline overlaid. The illustration/image IS the hero — text sits on top with a gradient scrim for legibility. At launch with no imagery, shows a dark gradient placeholder that still reads well. When imagery lands, it transforms the entire first impression. Single focal composition (Gestalt: figure/ground unity).</p>
+      <div class="flex gap-24 p-24 bg-gray-200 rounded-b-md">
+        <div class="flex-1">
+          <div class="viewport-label">Desktop — with placeholder</div>
+          <div class="preview-frame rounded-sm border border-border" style="max-width:1280px;">
+            <section class="w-full relative" style="min-height: 520px;">
+              <!-- Background: placeholder gradient (would be image/illustration) -->
+              <div class="absolute inset-0 placeholder-img"></div>
+              <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-gray-900/80 to-gray-900/40"></div>
+              <!-- Content -->
+              <div class="relative max-w-[1280px] mx-auto px-48 flex flex-col justify-end h-full pb-64 pt-128">
+                <h1 class="font-heading font-black text-[64px] leading-[0.95] tracking-tighter text-text-inverse mb-20 max-w-[700px]">
+                  Go deeper than the docs.
+                </h1>
+                <p class="text-xl text-gray-300 leading-relaxed mb-40 max-w-[500px]">Collaborative research expeditions into Unreal Engine internals. Small squads. Real code. Lasting resources.</p>
+                <div>
+                  <button class="inline-flex items-center gap-8 bg-accent-500 text-gray-900 font-semibold text-base px-32 py-12 rounded-sm hover:bg-accent-300 transition-colors">
+                    Join Discord <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6.5 3.5L11 8l-4.5 4.5" stroke="currentColor" stroke-width="2" /></svg>
+                  </button>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+        <div class="shrink-0">
+          <div class="viewport-label">Mobile — 375px</div>
+          <div class="preview-frame rounded-sm border border-border" style="width:375px;">
+            <section class="w-full relative" style="min-height: 480px;">
+              <div class="absolute inset-0 placeholder-img"></div>
+              <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-gray-900/80 to-gray-900/30"></div>
+              <div class="relative px-24 flex flex-col justify-end h-full pb-48 pt-96">
+                <h1 class="font-heading font-black text-[36px] leading-[0.95] tracking-tighter text-text-inverse mb-16">
+                  Go deeper than the docs.
+                </h1>
+                <p class="text-base text-gray-300 leading-relaxed mb-32">Collaborative research expeditions into Unreal Engine internals.</p>
+                <button class="inline-flex items-center gap-8 bg-accent-500 text-gray-900 font-semibold text-base px-32 py-12 rounded-sm w-full justify-center">
+                  Join Discord <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6.5 3.5L11 8l-4.5 4.5" stroke="currentColor" stroke-width="2" /></svg>
+                </button>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- VARIANT F: Centered with graphic band below -->
+    <!-- ════════════════════════════════════════ -->
+    <div class="mb-48">
+      <div class="variant-label">Variant F — Centered Text + Graphic Band Below</div>
+      <p class="text-xs text-text-tertiary px-20 py-8 bg-surface border-b border-border">Keeps the clean centered composition of Variant A, but adds a wide graphic band below the CTA that spans the full width. The text area and graphic area are vertically separated — unified by proximity (Gestalt) but not competing for the same space. The graphic band could be an illustration, a stylized code visualization, a screenshot, or even an animated canvas. At launch, the band can be a subtle dark strip with a geometric pattern or gradient that still provides visual weight.</p>
+      <div class="flex gap-24 p-24 bg-gray-200 rounded-b-md">
+        <div class="flex-1">
+          <div class="viewport-label">Desktop — 1280px</div>
+          <div class="preview-frame rounded-sm border border-border" style="max-width:1280px;">
+            <section class="w-full bg-background">
+              <div class="max-w-[800px] mx-auto px-48 text-center pt-80 pb-48">
+                <h1 class="font-heading font-black text-[49px] leading-tight tracking-tighter text-text-primary mb-20">Go deeper than the docs.</h1>
+                <p class="text-xl text-text-secondary leading-relaxed mb-40 max-w-[600px] mx-auto">Collaborative research expeditions into Unreal Engine internals. Small squads. Real code. Lasting resources.</p>
+                <button class="inline-flex items-center gap-8 bg-primary text-text-inverse font-semibold text-base px-32 py-12 rounded-sm">
+                  Join Discord <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6.5 3.5L11 8l-4.5 4.5" stroke="currentColor" stroke-width="2" /></svg>
+                </button>
+              </div>
+              <!-- Graphic band -->
+              <div class="w-full h-[240px] placeholder-img relative overflow-hidden">
+                <!-- At launch: subtle geometric pattern or gradient -->
+                <div class="absolute inset-0 bg-gradient-to-b from-gray-900 via-gray-800 to-gray-900"></div>
+                <div class="absolute inset-0 flex items-center justify-center">
+                  <div class="text-center">
+                    <div class="text-gray-600 text-xs font-mono">Graphic Band — 1280 × 240</div>
+                    <div class="text-gray-700 text-xs font-mono mt-4">Illustration / code visualization / screenshot</div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+        <div class="shrink-0">
+          <div class="viewport-label">Mobile — 375px</div>
+          <div class="preview-frame rounded-sm border border-border" style="width:375px;">
+            <section class="w-full bg-background">
+              <div class="px-24 text-center pt-48 pb-32">
+                <h1 class="font-heading font-black text-[31px] leading-tight tracking-tighter text-text-primary mb-16">Go deeper than the docs.</h1>
+                <p class="text-lg text-text-secondary leading-relaxed mb-32">Collaborative research expeditions into Unreal Engine internals.</p>
+                <button class="inline-flex items-center gap-8 bg-primary text-text-inverse font-semibold text-base px-32 py-12 rounded-sm w-full justify-center">
+                  Join Discord <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6.5 3.5L11 8l-4.5 4.5" stroke="currentColor" stroke-width="2" /></svg>
+                </button>
+              </div>
+              <div class="w-full h-[160px] relative overflow-hidden">
+                <div class="absolute inset-0 bg-gradient-to-b from-gray-900 via-gray-800 to-gray-900"></div>
+                <div class="absolute inset-0 flex items-center justify-center">
+                  <div class="text-gray-600 text-xs font-mono">Graphic Band</div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>

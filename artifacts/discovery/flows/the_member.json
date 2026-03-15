@@ -1,0 +1,29 @@
+{
+  "flow_name": "The Member",
+  "description": "An existing community member visits the site to check expedition status, browse the archive, or grab a link to share.",
+  "trigger": "Member navigates to the site directly or via bookmarked link.",
+  "persona": "The Community Member",
+  "steps": [
+    {
+      "step": 1,
+      "screen": "Landing Page or Archive",
+      "user_action": "Arrives on the site",
+      "system_response": "Expedition status indicator visible on landing page. Archive accessible from global nav.",
+      "next_screen": "Depends on intent",
+      "notes": "Members know the site. They need fast access, not persuasion."
+    },
+    {
+      "step": 2,
+      "screen": "Expedition Page",
+      "user_action": "Navigates to a specific expedition write-up",
+      "system_response": "Full expedition page loads with shareable URL.",
+      "next_screen": "External (sharing the link)",
+      "notes": "Good OG meta tags for social preview cards are critical \u2014 this is how Explorers get created."
+    }
+  ],
+  "success_state": "Member finds what they need quickly \u2014 status check, content reference, or shareable link.",
+  "error_states": [
+    "Expedition status is stale or not updated \u2014 must have a simple update mechanism and clear 'last updated' indicator.",
+    "Member can't find a specific write-up \u2014 archive organization and eventual search solve this as content scales."
+  ]
+}

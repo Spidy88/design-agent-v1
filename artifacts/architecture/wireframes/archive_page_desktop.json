@@ -1,0 +1,118 @@
+{
+  "screen_name": "archive_page",
+  "viewport": "desktop",
+  "image_width": 1280,
+  "image_height": 1400,
+  "elements": [
+    {
+      "type": "nav",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 64,
+      "label": "Global nav",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "container",
+      "x": 0,
+      "y": 64,
+      "w": 1280,
+      "h": 32,
+      "label": "Status sub-header (collapsed)",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "text_heading",
+      "x": 200,
+      "y": 140,
+      "w": 880,
+      "h": 56,
+      "label": "Page heading: Expeditions",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "text_body",
+      "x": 200,
+      "y": 208,
+      "w": 880,
+      "h": 32,
+      "label": "Brief description: browse all completed expedition research",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "container",
+      "x": 200,
+      "y": 280,
+      "w": 880,
+      "h": 48,
+      "label": "Filter bar placeholder: hidden at launch, reserved for topic/status filters when archive grows to 6+ entries",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "card",
+      "x": 200,
+      "y": 360,
+      "w": 880,
+      "h": 200,
+      "label": "Expedition card (list format): thumbnail left, title + topic tag + outcome badge + 2-line summary + date right. Click navigates to expedition page.",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "card",
+      "x": 200,
+      "y": 580,
+      "w": 880,
+      "h": 200,
+      "label": "Expedition card 2: failed expeditions get distinct badge color and muted thumbnail.",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "card",
+      "x": 200,
+      "y": 800,
+      "w": 880,
+      "h": 200,
+      "label": "Expedition card 3",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "container",
+      "x": 0,
+      "y": 1100,
+      "w": 1280,
+      "h": 260,
+      "label": "Closing CTA: pitch + Join Discord",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "text_heading",
+      "x": 300,
+      "y": 1140,
+      "w": 680,
+      "h": 48,
+      "label": "CTA headline",
+      "depth": 1,
+      "parent": 8
+    },
+    {
+      "type": "button",
+      "x": 540,
+      "y": 1220,
+      "w": 200,
+      "h": 48,
+      "label": "Join Discord CTA",
+      "depth": 1,
+      "parent": 8
+    }
+  ]
+}

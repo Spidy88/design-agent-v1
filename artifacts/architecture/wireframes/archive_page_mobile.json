@@ -1,0 +1,98 @@
+{
+  "screen_name": "archive_page",
+  "viewport": "mobile",
+  "image_width": 375,
+  "image_height": 1600,
+  "elements": [
+    {
+      "type": "nav",
+      "x": 0,
+      "y": 0,
+      "w": 375,
+      "h": 56,
+      "label": "Global nav",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "text_heading",
+      "x": 24,
+      "y": 80,
+      "w": 327,
+      "h": 44,
+      "label": "Page heading: Expeditions",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "text_body",
+      "x": 24,
+      "y": 132,
+      "w": 327,
+      "h": 28,
+      "label": "Brief description",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "card",
+      "x": 24,
+      "y": 192,
+      "w": 327,
+      "h": 280,
+      "label": "Expedition card: vertical layout \u2014 thumbnail top, title + topic tag + outcome badge + summary below. Tap navigates to expedition page.",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "card",
+      "x": 24,
+      "y": 492,
+      "w": 327,
+      "h": 280,
+      "label": "Expedition card 2",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "card",
+      "x": 24,
+      "y": 792,
+      "w": 327,
+      "h": 280,
+      "label": "Expedition card 3",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "container",
+      "x": 0,
+      "y": 1140,
+      "w": 375,
+      "h": 300,
+      "label": "Closing CTA section",
+      "depth": 0,
+      "parent": null
+    },
+    {
+      "type": "text_heading",
+      "x": 24,
+      "y": 1180,
+      "w": 327,
+      "h": 48,
+      "label": "CTA headline",
+      "depth": 1,
+      "parent": 6
+    },
+    {
+      "type": "button",
+      "x": 24,
+      "y": 1250,
+      "w": 327,
+      "h": 48,
+      "label": "Join Discord CTA (full width)",
+      "depth": 1,
+      "parent": 6
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ExpeditionCard — Variants Preview</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,600,700,900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'gray': { '50': '#F8F8FA', '100': '#F0F0F4', '200': '#E0E0E6', '300': '#CCCCD4', '400': '#9898A4', '500': '#6E6E7C', '600': '#4E4E5A', '700': '#36363E', '800': '#222228', '900': '#141418' },
+            'accent': { '300': '#FFD27A', '400': '#FFC44D', '500': '#FFAE1A', '600': '#E69800', '700': '#B87A00' },
+            'background': '#F8F8FA', 'surface': '#FFFFFF', 'primary': '#141418',
+            'text-primary': '#141418', 'text-secondary': '#6E6E7C', 'text-tertiary': '#9898A4', 'text-inverse': '#FFFFFF',
+            'border': '#E0E0E6', 'border-strong': '#CCCCD4',
+          },
+          fontFamily: { heading: ['Satoshi', 'sans-serif'], body: ['Satoshi', 'sans-serif'], mono: ['Source Code Pro', 'monospace'] },
+          spacing: { '0':'0px','2':'2px','4':'4px','8':'8px','12':'12px','16':'16px','20':'20px','24':'24px','32':'32px','40':'40px','48':'48px','64':'64px','80':'80px','96':'96px','128':'128px' },
+          borderRadius: { 'none':'0px','xs':'4px','sm':'8px','md':'12px','lg':'16px','xl':'20px','full':'9999px' },
+          boxShadow: { 'xs':'0 1px 2px rgba(20,20,24,0.04)','sm':'0 2px 8px rgba(20,20,24,0.06)','md':'0 4px 16px rgba(20,20,24,0.08)','lg':'0 12px 40px rgba(20,20,24,0.1)' },
+        },
+      },
+    }
+  </script>
+  <style>
+    body { font-family: 'Satoshi', sans-serif; background: #E0E0E6; }
+    .preview-frame { background: #F8F8FA; overflow: hidden; }
+    .variant-label { font-family: 'Source Code Pro', monospace; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #6E6E7C; padding: 12px 20px; background: #F0F0F4; border-bottom: 1px solid #E0E0E6; }
+    .viewport-label { font-family: 'Source Code Pro', monospace; font-size: 10px; color: #9898A4; text-align: center; padding: 6px; }
+    .placeholder-img { background: linear-gradient(135deg, #222228 0%, #36363E 50%, #222228 100%); display: flex; align-items: center; justify-content: center; color: #6E6E7C; font-size: 11px; font-family: 'Source Code Pro', monospace; }
+  </style>
+</head>
+<body class="p-32">
+  <div class="max-w-[1400px] mx-auto">
+    <h1 class="font-heading font-black text-3xl text-text-primary mb-4">ExpeditionCard</h1>
+    <p class="text-sm text-text-secondary mb-32">Used in archive listing and landing page showcase. 3 variants — each shown in both horizontal (archive desktop) and vertical (mobile/showcase) contexts.</p>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- VARIANT A: Standard (current) -->
+    <!-- ════════════════════════════════════════ -->
+    <div class="mb-48">
+      <div class="variant-label">Variant A — Standard Card</div>
+      <p class="text-xs text-text-tertiary px-20 py-8 bg-surface border-b border-border">Thumbnail + text content with topic/outcome tags, excerpt, squad avatars, and metadata. Clean and informational. The workhorse card.</p>
+      <div class="flex gap-24 p-24 bg-gray-200 rounded-b-md">
+        <!-- Horizontal (archive desktop) -->
+        <div class="flex-1">
+          <div class="viewport-label">Horizontal — Archive Desktop</div>
+          <div class="preview-frame rounded-sm border border-border p-24" style="max-width:900px;">
+            <a href="#" class="group flex bg-surface rounded-md border border-border hover:shadow-md transition-all duration-200 overflow-hidden">
+              <div class="w-[280px] shrink-0 overflow-hidden placeholder-img">
+                <span>280 × auto</span>
+              </div>
+              <div class="flex-1 p-24 flex flex-col justify-between">
+                <div class="space-y-12">
+                  <div class="flex items-center gap-8">
+                    <span class="text-xs font-semibold uppercase tracking-wide text-accent-600">Networking</span>
+                    <span class="text-xs text-text-tertiary">·</span>
+                    <span class="text-xs text-text-tertiary">Chronicle Published</span>
+                  </div>
+                  <h3 class="font-heading font-bold text-xl text-text-primary leading-snug">Understanding the Replication Graph</h3>
+                  <p class="text-sm text-text-secondary leading-normal">A deep dive into how Unreal Engine's Replication Graph optimizes network relevancy for large-scale multiplayer games.</p>
+                </div>
+                <div class="flex items-center justify-between pt-16">
+                  <div class="flex items-center gap-4">
+                    <div class="w-[28px] h-[28px] rounded-full bg-gray-200 flex items-center justify-center text-xs font-medium text-text-secondary border-2 border-surface">NF</div>
+                    <div class="w-[28px] h-[28px] rounded-full bg-gray-200 flex items-center justify-center text-xs font-medium text-text-secondary -ml-[4px] border-2 border-surface">AK</div>
+                    <div class="w-[28px] h-[28px] rounded-full bg-gray-200 flex items-center justify-center text-xs font-medium text-text-secondary -ml-[4px] border-2 border-surface">JR</div>
+                  </div>
+                  <span class="text-xs text-text-tertiary">Feb 2026 · 18 min read</span>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+        <!-- Vertical (mobile) -->
+        <div class="shrink-0">
+          <div class="viewport-label">Vertical — Mobile / Showcase</div>
+          <div class="preview-frame rounded-sm border border-border p-24" style="width:375px;">
+            <a href="#" class="group block bg-surface rounded-md border border-border hover:shadow-md transition-all duration-200 overflow-hidden">
+              <div class="aspect-[16/9] overflow-hidden placeholder-img">
+                <span>full × 16:9</span>
+              </div>
+              <div class="p-20 space-y-12">
+                <div class="flex items-center gap-8">
+                  <span class="text-xs font-semibold uppercase tracking-wide text-accent-600">Networking</span>
+                  <span class="text-xs text-text-tertiary">·</span>
+                  <span class="text-xs text-text-tertiary">Chronicle Published</span>
+                </div>
+                <h3 class="font-heading font-bold text-lg text-text-primary leading-snug">Understanding the Replication Graph</h3>
+                <p class="text-sm text-text-secondary leading-normal">A deep dive into how Unreal Engine's Replication Graph optimizes network relevancy.</p>
+                <div class="flex items-center justify-between pt-8 border-t border-border">
+                  <div class="flex items-center gap-4">
+                    <div class="w-[28px] h-[28px] rounded-full bg-gray-200 flex items-center justify-center text-xs font-medium text-text-secondary border-2 border-surface">NF</div>
+                    <div class="w-[28px] h-[28px] rounded-full bg-gray-200 flex items-center justify-center text-xs font-medium text-text-secondary -ml-[4px] border-2 border-surface">AK</div>
+                    <div class="w-[28px] h-[28px] rounded-full bg-gray-200 flex items-center justify-center text-xs font-medium text-text-secondary -ml-[4px] border-2 border-surface">JR</div>
+                  </div>
+                  <span class="text-xs text-text-tertiary">Feb 2026 · 18 min</span>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- VARIANT B: Minimal / Text-forward -->
+    <!-- ════════════════════════════════════════ -->
+    <div class="mb-48">
+      <div class="variant-label">Variant B — Minimal Text-Forward</div>
+      <p class="text-xs text-text-tertiary px-20 py-8 bg-surface border-b border-border">No thumbnail. Title-dominant with a subtle accent bar on the left edge. Emphasizes the research topic over imagery. More editorial, less visual browsing. Works well when you don't have strong imagery for every expedition.</p>
+      <div class="flex gap-24 p-24 bg-gray-200 rounded-b-md">
+        <!-- Horizontal -->
+        <div class="flex-1">
+          <div class="viewport-label">Horizontal — Archive Desktop</div>
+          <div class="preview-frame rounded-sm border border-border p-24" style="max-width:900px;">
+            <a href="#" class="group block bg-surface rounded-md border border-border hover:shadow-md transition-all duration-200 overflow-hidden border-l-[3px] border-l-accent-500">
+              <div class="p-24 flex items-start justify-between gap-24">
+                <div class="space-y-12 flex-1">
+                  <div class="flex items-center gap-8">
+                    <span class="text-xs font-semibold uppercase tracking-wide text-accent-600">Networking</span>
+                    <span class="text-xs text-text-tertiary">·</span>
+                    <span class="text-xs text-text-tertiary">Chronicle Published</span>
+                  </div>
+                  <h3 class="font-heading font-bold text-xl text-text-primary leading-snug group-hover:text-accent-600 transition-colors">Understanding the Replication Graph</h3>
+                  <p class="text-sm text-text-secondary leading-normal max-w-[540px]">A deep dive into how Unreal Engine's Replication Graph optimizes network relevancy for large-scale multiplayer games.</p>
+                </div>
+                <div class="text-right shrink-0 space-y-8">
+                  <div class="flex items-center gap-4 justify-end">
+                    <div class="w-[28px] h-[28px] rounded-full bg-gray-200 flex items-center justify-center text-xs font-medium text-text-secondary border-2 border-surface">NF</div>
+                    <div class="w-[28px] h-[28px] rounded-full bg-gray-200 flex items-center justify-center text-xs font-medium text-text-secondary -ml-[4px] border-2 border-surface">AK</div>
+                    <div class="w-[28px] h-[28px] rounded-full bg-gray-200 flex items-center justify-center text-xs font-medium text-text-secondary -ml-[4px] border-2 border-surface">JR</div>
+                  </div>
+                  <span class="text-xs text-text-tertiary block">Feb 2026 · 18 min</span>
+                </div>
+              </div>
+            </a>
+
+            <!-- Second card for list context -->
+            <a href="#" class="group block bg-surface rounded-md border border-border hover:shadow-md transition-all duration-200 overflow-hidden border-l-[3px] border-l-gray-300 mt-16">
+              <div class="p-24 flex items-start justify-between gap-24">
+                <div class="space-y-12 flex-1">
+                  <div class="flex items-center gap-8">
+                    <span class="text-xs font-semibold uppercase tracking-wide text-accent-600">Gameplay</span>
+                    <span class="text-xs text-text-tertiary">·</span>
+                    <span class="text-xs text-text-tertiary">Voyage Complete</span>
+                  </div>
+                  <h3 class="font-heading font-bold text-xl text-text-primary leading-snug group-hover:text-accent-600 transition-colors">Character Movement Internals</h3>
+                  <p class="text-sm text-text-secondary leading-normal max-w-[540px]">Understanding the prediction and correction pipeline in UCharacterMovementComponent.</p>
+                </div>
+                <div class="text-right shrink-0 space-y-8">
+                  <div class="flex items-center gap-4 justify-end">
+                    <div class="w-[28px] h-[28px] rounded-full bg-gray-200 flex items-center justify-center text-xs font-medium text-text-secondary border-2 border-surface">JR</div>
+                    <div class="w-[28px] h-[28px] rounded-full bg-gray-200 flex items-center justify-center text-xs font-medium text-text-secondary -ml-[4px] border-2 border-surface">ML</div>
+                  </div>
+                  <span class="text-xs text-text-tertiary block">Dec 2025 · 22 min</span>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+        <!-- Mobile -->
+        <div class="shrink-0">
+          <div class="viewport-label">Vertical — Mobile</div>
+          <div class="preview-frame rounded-sm border border-border p-24" style="width:375px;">
+            <a href="#" class="group block bg-surface rounded-md border border-border overflow-hidden border-l-[3px] border-l-accent-500">
+              <div class="p-20 space-y-12">
+                <div class="flex items-center gap-8">
+                  <span class="text-xs font-semibold uppercase tracking-wide text-accent-600">Networking</span>
+                  <span class="text-xs text-text-tertiary">·</span>
+                  <span class="text-xs text-text-tertiary">Chronicle</span>
+                </div>
+                <h3 class="font-heading font-bold text-lg text-text-primary leading-snug">Understanding the Replication Graph</h3>
+                <p class="text-sm text-text-secondary leading-normal">A deep dive into how Unreal Engine's Replication Graph optimizes network relevancy.</p>
+                <div class="flex items-center justify-between pt-8 border-t border-border">
+                  <div class="flex items-center gap-4">
+                    <div class="w-[28px] h-[28px] rounded-full bg-gray-200 flex items-center justify-center text-xs font-medium text-text-secondary border-2 border-surface">NF</div>
+                    <div class="w-[28px] h-[28px] rounded-full bg-gray-200 flex items-center justify-center text-xs font-medium text-text-secondary -ml-[4px] border-2 border-surface">AK</div>
+                  </div>
+                  <span class="text-xs text-text-tertiary">Feb 2026 · 18 min</span>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- VARIANT C: Featured / Large -->
+    <!-- ════════════════════════════════════════ -->
+    <div class="mb-48">
+      <div class="variant-label">Variant C — Featured Hero Card</div>
+      <p class="text-xs text-text-tertiary px-20 py-8 bg-surface border-b border-border">Full-width card with large image overlay and text on dark background. Designed for the landing page showcase or a "featured expedition" slot at the top of the archive. Only use for 1 card — not a list format.</p>
+      <div class="flex gap-24 p-24 bg-gray-200 rounded-b-md">
+        <!-- Desktop -->
+        <div class="flex-1">
+          <div class="viewport-label">Desktop — Featured</div>
+          <div class="preview-frame rounded-sm border border-border" style="max-width:1280px;">
+            <div class="p-48 bg-background">
+              <a href="#" class="group block relative rounded-md overflow-hidden" style="height: 400px;">
+                <div class="absolute inset-0 placeholder-img"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-gray-900/60 to-transparent"></div>
+                <div class="absolute bottom-0 left-0 right-0 p-40">
+                  <div class="flex items-center gap-8 mb-12">
+                    <span class="text-xs font-semibold uppercase tracking-wide text-accent-500">Networking</span>
+                    <span class="text-xs text-gray-400">·</span>
+                    <span class="text-xs text-gray-400">Chronicle Published</span>
+                  </div>
+                  <h3 class="font-heading font-black text-3xl text-text-inverse leading-snug mb-12 group-hover:text-accent-300 transition-colors">Understanding the Replication Graph</h3>
+                  <p class="text-base text-gray-300 leading-normal max-w-[600px] mb-20">A deep dive into how Unreal Engine's Replication Graph optimizes network relevancy for large-scale multiplayer games.</p>
+                  <div class="flex items-center gap-16">
+                    <div class="flex items-center gap-4">
+                      <div class="w-[32px] h-[32px] rounded-full bg-gray-700 flex items-center justify-center text-xs font-medium text-gray-300 border-2 border-gray-800">NF</div>
+                      <div class="w-[32px] h-[32px] rounded-full bg-gray-700 flex items-center justify-center text-xs font-medium text-gray-300 -ml-[6px] border-2 border-gray-800">AK</div>
+                      <div class="w-[32px] h-[32px] rounded-full bg-gray-700 flex items-center justify-center text-xs font-medium text-gray-300 -ml-[6px] border-2 border-gray-800">JR</div>
+                    </div>
+                    <span class="text-sm text-gray-400">Feb 2026 · 18 min read</span>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+        <!-- Mobile -->
+        <div class="shrink-0">
+          <div class="viewport-label">Mobile — Featured</div>
+          <div class="preview-frame rounded-sm border border-border" style="width:375px;">
+            <div class="p-24 bg-background">
+              <a href="#" class="group block relative rounded-md overflow-hidden" style="height: 380px;">
+                <div class="absolute inset-0 placeholder-img"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-gray-900/70 to-transparent"></div>
+                <div class="absolute bottom-0 left-0 right-0 p-24">
+                  <div class="flex items-center gap-8 mb-8">
+                    <span class="text-xs font-semibold uppercase tracking-wide text-accent-500">Networking</span>
+                    <span class="text-xs text-gray-400">·</span>
+                    <span class="text-xs text-gray-400">Chronicle</span>
+                  </div>
+                  <h3 class="font-heading font-black text-2xl text-text-inverse leading-snug mb-12">Understanding the Replication Graph</h3>
+                  <p class="text-sm text-gray-300 leading-normal mb-16">A deep dive into Replication Graph network relevancy optimization.</p>
+                  <div class="flex items-center gap-12">
+                    <div class="flex items-center gap-4">
+                      <div class="w-[28px] h-[28px] rounded-full bg-gray-700 flex items-center justify-center text-xs font-medium text-gray-300 border-2 border-gray-800">NF</div>
+                      <div class="w-[28px] h-[28px] rounded-full bg-gray-700 flex items-center justify-center text-xs font-medium text-gray-300 -ml-[4px] border-2 border-gray-800">AK</div>
+                    </div>
+                    <span class="text-xs text-gray-400">18 min read</span>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>

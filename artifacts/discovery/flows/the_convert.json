@@ -1,0 +1,29 @@
+{
+  "flow_name": "The Convert",
+  "description": "A visitor who already knows about Unreal Expeditions arrives to join. Minimal friction path to Discord.",
+  "trigger": "Visitor arrives via referral, word of mouth, or direct link, already knowing what the community is.",
+  "persona": "The Deep Diver",
+  "steps": [
+    {
+      "step": 1,
+      "screen": "Any Page",
+      "user_action": "Arrives on the site",
+      "system_response": "Join Discord CTA visible immediately in navigation and page content.",
+      "next_screen": "Discord (external)",
+      "notes": "The Convert's path is one click. The CTA must be in global nav so it works regardless of which page they land on."
+    },
+    {
+      "step": 2,
+      "screen": "Discord (external)",
+      "user_action": "Clicks Join Discord",
+      "system_response": "Redirects to Discord invite link.",
+      "next_screen": "Discord server",
+      "notes": "Two actions maximum: arrive, click. Done."
+    }
+  ],
+  "success_state": "Visitor joins the Discord server within seconds of arriving on the site.",
+  "error_states": [
+    "Join CTA not visible on the page they landed on \u2014 global nav placement prevents this.",
+    "Discord invite link expired \u2014 use permanent invite link, monitor regularly."
+  ]
+}
